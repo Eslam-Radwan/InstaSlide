@@ -43,5 +43,4 @@ if __name__ == "__main__":
         sys.exit(1)
     input_pdf = sys.argv[1]
     output_dir = sys.argv[2]
-    theme = sys.argv[3] if len(sys.argv) > 3 else "Madrid"
-    generate_slides(input_pdf, output_dir, theme)
+    generate_slides(input_pdf, output_dir)

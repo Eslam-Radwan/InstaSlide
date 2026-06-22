@@ -3,6 +3,7 @@ import subprocess
 import sys
 import tempfile
 import shutil
+import config
 
 REPO_URL = "https://github.com/Eslam-Radwan/Insta-Kctv.git"
 REPO_DIR = os.path.join(os.path.dirname(__file__), "Insta-Kctv/")
@@ -12,7 +13,7 @@ def run(input_pdf: str, output_dir: str):
     if not os.path.exists(REPO_DIR):
         subprocess.run(["git", "clone", REPO_URL, REPO_DIR], check=True)
 
-    model_name = os.getenv("MODEL_NAME", "gemma4:31b-cloud")
+    model_name = config.get("MODEL_NAME", "gemma4:31b-cloud")
 
     subprocess.run([
         "pip", "install", "-r",
