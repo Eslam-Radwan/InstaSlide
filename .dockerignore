@@ -6,3 +6,5 @@ venv/
 .git/
 .gitignore
 .python-version
+config.json
+
