@@ -1,16 +1,32 @@
-from fastapi import FastAPI, UploadFile, File
+from fastapi import FastAPI, UploadFile, File, BackgroundTasks
 from fastapi.responses import FileResponse
-import subprocess, tempfile, os, shutil
+from scripts.kctv import run as run_kctv
+import tempfile, os, glob, shutil
 
 app = FastAPI()
 
+
 @app.post("/generate-presentation")
-async def run_script1(file: UploadFile = File(...), method ="kctv"):
+async def generate_presentation(
+    file: UploadFile = File(...),
+    background_tasks: BackgroundTasks = BackgroundTasks(),
+    method = "kctv"
+):
     if method == "kctv":
-        with tempfile.TemporaryDirectory() as tmpdir:
-            input_path = os.path.join(tmpdir, file.filename)
-            output_path = os.path.join(tmpdir, "output")
-            with open(input_path, "wb") as f:
-                f.write(await file.read())
-            subprocess.run(["python", "scripts/kctv.py", input_path, output_path], check=True)
-            return FileResponse(output_path)
+        tmpdir = tempfile.mkdtemp()
+        input_path = os.path.join(tmpdir, "input.pdf")
+        output_dir = os.path.join(tmpdir, "output")
+        os.makedirs(output_dir, exist_ok=True)
+
+        with open(input_path, "wb") as f:
+            f.write(await file.read())
+
+        run_kctv(input_path, output_dir)
+
+        pdf_path = os.path.join(output_dir, "input_slides.pdf")
+        if not os.path.exists(pdf_path):
+            shutil.rmtree(tmpdir, ignore_errors=True)
+            return {"error": "No PDF generated"}
+
+        background_tasks.add_task(shutil.rmtree, tmpdir, ignore_errors=True)
+        return FileResponse(pdf_path)

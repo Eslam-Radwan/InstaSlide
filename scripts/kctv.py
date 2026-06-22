@@ -5,7 +5,7 @@ import tempfile
 import shutil
 
 REPO_URL = "https://github.com/Eslam-Radwan/Insta-Kctv.git"
-REPO_DIR = os.path.join(os.path.dirname(__file__), "Insta-Kctv/output")
+REPO_DIR = os.path.join(os.path.dirname(__file__), "Insta-Kctv/")
 
 
 def run(input_pdf: str, output_dir: str):
@@ -27,7 +27,7 @@ def run(input_pdf: str, output_dir: str):
         "--which-template", "slides",
     ], check=True)
 
-    tex_file = os.path.join(output_dir, f"{os.filename(__file__)}_slides.tex")
+    tex_file = os.path.join(output_dir, "input_slides.tex")
     subprocess.run([
         "python",
         os.path.join(REPO_DIR, "kctv/compile_tex.py"),
