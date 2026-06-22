@@ -1,18 +1,14 @@
 import os
 import json
-from dotenv import load_dotenv
-
-# Load local .env at startup
-load_dotenv()
 
 CONFIG_FILE = "config.json"
 
-# In-memory config dictionary with default fallbacks
+# In-memory config dictionary with static defaults
 _config = {
-    "OPENAI_API_KEY": os.getenv("OPENAI_API_KEY"),
-    "OPENAI_BASE_URL": os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1"),
-    "MODEL_NAME": os.getenv("MODEL_NAME", "gpt-4o-mini"),
-    "API_KEY": os.getenv("API_KEY")
+    "OPENAI_API_KEY": None,
+    "OPENAI_BASE_URL": None,
+    "MODEL_NAME": None,
+    "API_KEY": None
 }
 
 def load_config():
