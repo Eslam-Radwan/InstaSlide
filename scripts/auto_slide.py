@@ -2,27 +2,14 @@ import os
 import subprocess
 import sys
 
-REPO_URL = "https://github.com/Westlake-AGI-Lab/Auto-Slides.git"
 REPO_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "Auto-Slides/"))
 
-def generate_slides(input_path: str, output_dir: str):
-    if not os.path.exists(REPO_DIR):
-        print(f"Cloning repository into {REPO_DIR}...")
-        subprocess.run(
-            ["git", "clone", "--depth", "1", REPO_URL, REPO_DIR],
-            check=True
-        )
-    
-    # 2. Install required Python packages (usually already installed in Docker)
-    print("Installing Python dependencies for Auto-Slides...")
-    subprocess.run(["pip", "install", "-r", os.path.join(REPO_DIR, "requirements.txt")], check=True)
-
-    # 3. Download the necessary models (usually pre-downloaded in Docker)
-    print("Downloading marker-pdf models...")
-    subprocess.run(["python", "down_model.py"], cwd=REPO_DIR, check=True)
-
-    # 4. Run the main slide generation pipeline
+def run_autoslides(input_path: str, output_dir: str):
     print(f"Running the slide generator for: {input_path}...")
+    
+    subprocess.run(["pip", "install", "-r", os.path.join(AUTO_SLIDES_REPO_DIR, "requirements.txt")], check=True)
+    subprocess.run(["python", os.path.join(AUTO_SLIDES_REPO_DIR, "down_model.py")], check=True)
+
     subprocess.run(
         [
             "python", "main.py", 
