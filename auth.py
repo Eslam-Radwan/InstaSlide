@@ -1,6 +1,8 @@
 from fastapi import HTTPException, Depends
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 import config
+import os
+
 
 security = HTTPBearer(auto_error=False)
 

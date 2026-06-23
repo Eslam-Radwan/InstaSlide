@@ -1,6 +1,4 @@
 fastapi
-
-openai
-python-multipart>=0.0.7
-uvicorn
-
+uvicorn[standard]
+pydantic
+python-multipart
