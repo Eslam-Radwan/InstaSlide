@@ -131,10 +131,8 @@ async def get_config(_: str = Depends(verify_token)):
 async def set_config(body: ConfigBody, _: str = Depends(verify_token)):
     if body.openai_api_key is not None:
         openai_config["openai_api_key"] = body.openai_api_key
-        os.environ["OPENAI_API_KEY"] = body.openai_api_key
     if body.openai_base_url is not None:
         openai_config["openai_base_url"] = body.openai_base_url
-        os.environ["OPENAI_BASE_URL"] = body.openai_base_url
     if body.model_name is not None:
         openai_config["model_name"] = body.model_name
     return {"status": "ok"}
