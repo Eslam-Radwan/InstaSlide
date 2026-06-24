@@ -1,0 +1,6 @@
+[submodule "scripts/Auto-Slides"]
+	path = scripts/Auto-Slides
+	url = https://github.com/Westlake-AGI-Lab/Auto-Slides.git
+[submodule "scripts/Insta-Kctv"]
+	path = scripts/Insta-Kctv
+	url = https://github.com/Eslam-Radwan/Insta-Kctv.git

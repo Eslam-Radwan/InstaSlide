@@ -13,7 +13,6 @@ frontend/dist/
 output/
 input/
 
-Insta-Kctv/
 # Kaggle pipeline generated artifacts
 backend/kernel-metadata.json
 backend/input/dataset-metadata.json
