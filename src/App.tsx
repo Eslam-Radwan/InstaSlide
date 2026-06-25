@@ -30,6 +30,7 @@ export default function Page() {
     baseUrl: "https://api.openai.com/v1",
     apiKey: "",
     modelName: "gpt-4o",
+    studioApiKey: "",
   })
 
   React.useEffect(() => {
@@ -100,7 +101,7 @@ export default function Page() {
     addLog(`Uploading file: ${fileRecord.name} (${fileRecord.size})`, "info")
 
     try {
-      const jobId = await generate(fileRecord.fileObject, selectedPresentation)
+      const jobId = await generate(fileRecord.fileObject, selectedPresentation, config.studioApiKey)
       addLog(`Generation job successfully started! Job ID: ${jobId}`, "ok")
       addLog(`Waiting for backend compilation... (this might take a few minutes)`, "info")
 

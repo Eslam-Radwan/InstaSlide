@@ -20,6 +20,7 @@ export type LlmConfig = {
   baseUrl: string
   apiKey: string
   modelName: string
+  studioApiKey: string
 }
 
 type LlmConfigDialogProps = {
@@ -57,6 +58,19 @@ export function LlmConfigDialog({ open, onOpenChange, config, onSave }: LlmConfi
           </DialogHeader>
 
           <FieldGroup className="py-4">
+            <Field>
+              <FieldLabel htmlFor="studio-api-key">Studio API Key</FieldLabel>
+              <Input
+                id="studio-api-key"
+                type="password"
+                value={draft.studioApiKey}
+                onChange={(e) => setDraft((d) => ({ ...d, studioApiKey: e.target.value }))}
+                placeholder="Enter Studio API Key"
+                autoComplete="off"
+              />
+              <FieldDescription>Required key to authenticate and authorize calls to the backend.</FieldDescription>
+            </Field>
+
             <Field>
               <FieldLabel htmlFor="base-url">OpenAI Base URL</FieldLabel>
               <Input

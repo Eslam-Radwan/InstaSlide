@@ -10,6 +10,7 @@ export type LlmConfig = {
   baseUrl: string
   apiKey: string
   modelName: string
+  studioApiKey: string
 }
 
 export type OutputNode = {

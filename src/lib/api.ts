@@ -8,11 +8,10 @@ export type LogLine = {
   text: string
 }
 
-export async function fetchConfig(): Promise<LlmConfig> {
-  const key = import.meta.env.VITE_API_KEY || ""
+export async function fetchConfig(studioApiKey: string): Promise<LlmConfig> {
   const res = await fetch(`${API_BASE}/api/config`, {
     headers: {
-      "Authorization": `Bearer ${key}`,
+      "Authorization": `Bearer ${studioApiKey}`,
     },
   })
   if (!res.ok) throw new Error("Failed to fetch LLM config")
@@ -21,15 +20,15 @@ export async function fetchConfig(): Promise<LlmConfig> {
     baseUrl: data.openai_base_url || "",
     apiKey: data.openai_api_key || "",
     modelName: data.model_name || "",
+    studioApiKey: studioApiKey,
   }
 }
 
 export async function saveConfig(config: LlmConfig): Promise<{ status: string }> {
-  const key = import.meta.env.VITE_API_KEY || ""
   const res = await fetch(`${API_BASE}/api/config`, {
     method: "POST",
     headers: {
-      "Authorization": `Bearer ${key}`,
+      "Authorization": `Bearer ${config.studioApiKey}`,
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
@@ -42,15 +41,14 @@ export async function saveConfig(config: LlmConfig): Promise<{ status: string }>
   return res.json()
 }
 
-export async function generate(file: File, method: string): Promise<string> {
-  const key = import.meta.env.VITE_API_KEY || ""
+export async function generate(file: File, method: string, studioApiKey: string): Promise<string> {
   const form = new FormData()
   form.append("file", file)
 
   const res = await fetch(`${API_BASE}/api/generate?method=${method}`, {
     method: "POST",
     headers: {
-      "Authorization": `Bearer ${key}`,
+      "Authorization": `Bearer ${studioApiKey}`,
     },
     body: form,
   })
