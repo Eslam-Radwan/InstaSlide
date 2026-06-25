@@ -5,45 +5,24 @@ import * as React from "react"
 import { AppHeader } from "@/components/studio/app-header"
 import { LeftPanel } from "@/components/studio/left-panel"
 import { CenterPanel } from "@/components/studio/center-panel"
-import { RightPanel } from "@/components/studio/right-panel"
 import { LlmConfigDialog } from "@/components/studio/llm-config-dialog"
+import { type WorkspaceFile, type LlmConfig } from "@/lib/studio-data"
 import {
-  DIAGRAM_APPROACHES,
-  PRESENTATION_MODELS,
-  type GeneratedDiagram,
-  type WorkspaceFile,
-  type LlmConfig,
-  type OutputNode,
-} from "@/lib/studio-data"
-import {
-  uploadFile,
-  generatePresentation,
-  fetchFiles,
-  fetchOutputs,
-  fetchSlides,
-  fetchLogs,
-  fetchFigures,
   API_BASE,
-  type SlideData,
+  saveConfig,
+  generate,
+  pollOutput,
   type LogLine,
-  type FigureData,
 } from "@/lib/api"
 
 export default function Page() {
-  const [files, setFiles] = React.useState<WorkspaceFile[]>([])
-  const [selectedInputId, setSelectedInputId] = React.useState<string | null>(null)
-  const [selectedApproaches, setSelectedApproaches] = React.useState<Set<string>>(
-    () => new Set([DIAGRAM_APPROACHES[0].value]),
-  )
-  const [model, setModel] = React.useState(PRESENTATION_MODELS[0].value)
+  const [files, setFiles] = React.useState<(WorkspaceFile & { fileObject: File })[]>([])
+  const [selectedFileId, setSelectedFileId] = React.useState<string | null>(null)
+  const [selectedPresentation, setSelectedPresentation] = React.useState<"kctv" | "autoslides">("kctv")
+  const [runDiagram, setRunDiagram] = React.useState(false)
   const [activeTab, setActiveTab] = React.useState("presentation")
-  const [diagrams, setDiagrams] = React.useState<GeneratedDiagram[]>([])
-  const [selectedDiagramId, setSelectedDiagramId] = React.useState<string | null>(null)
-  const [outputTree, setOutputTree] = React.useState<OutputNode[]>([])
-  const [selectedOutputId, setSelectedOutputId] = React.useState<string | null>(null)
-  const [slides, setSlides] = React.useState<SlideData[]>([])
   const [logs, setLogs] = React.useState<LogLine[]>([])
-  const [figures, setFigures] = React.useState<FigureData[]>([])
+  const [pdfUrl, setPdfUrl] = React.useState<string | null>(null)
   const [isGenerating, setIsGenerating] = React.useState(false)
   const [settingsOpen, setSettingsOpen] = React.useState(false)
   const [backendStatus, setBackendStatus] = React.useState<"checking" | "online" | "offline">("checking")
@@ -56,7 +35,7 @@ export default function Page() {
   React.useEffect(() => {
     async function checkHealth() {
       try {
-        const res = await fetch(`${API_BASE}/api/health`)
+        const res = await fetch(`${API_BASE}/health`)
         if (res.ok) {
           const data = await res.json()
           if (data.status === "ok") {
@@ -74,152 +53,156 @@ export default function Page() {
     return () => clearInterval(interval)
   }, [])
 
-  // Select first output PDF by default if none selected
-  React.useEffect(() => {
-    if (outputTree.length > 0 && !selectedOutputId) {
-      const firstPdf = outputTree.find(node => node.name.endsWith(".pdf"))
-      if (firstPdf) {
-        setSelectedOutputId(firstPdf.id)
-      }
+  async function handleSaveConfig(newConfig: LlmConfig) {
+    try {
+      await saveConfig(newConfig)
+      setConfig(newConfig)
+    } catch (err) {
+      alert(`Failed to save config on backend: ${err instanceof Error ? err.message : "Unknown error"}`)
     }
-  }, [outputTree, selectedOutputId])
+  }
 
-  const selectedOutput = outputTree.find((node) => node.id === selectedOutputId) ?? null
-  const pdfUrl = selectedOutput && selectedOutput.name.endsWith(".pdf")
-    ? `${API_BASE}/output/${selectedOutput.name}`
-    : (outputTree.find(node => node.name.endsWith(".pdf")) 
-       ? `${API_BASE}/output/${outputTree.find(node => node.name.endsWith(".pdf"))?.name}` 
-       : null)
+  const addLog = (text: string, level: LogLine["level"] = "info") => {
+    const time = new Date().toLocaleTimeString()
+    setLogs((prev) => [...prev, { time, level, text }])
+  }
 
-  React.useEffect(() => {
-    async function loadData() {
-      try {
-        const loadedFiles = await fetchFiles()
-        setFiles(loadedFiles)
-        if (loadedFiles.length > 0) {
-          setSelectedInputId(loadedFiles[0].id)
+  async function handleGenerate() {
+    if (!selectedFileId) {
+      alert("Please upload and select a source file first.")
+      return
+    }
+
+    const fileRecord = files.find((f) => f.id === selectedFileId)
+    if (!fileRecord) {
+      alert("Selected file not found.")
+      return
+    }
+
+    setIsGenerating(true)
+    setActiveTab("output")
+    setLogs([])
+    setPdfUrl(null)
+
+    // Log diagram agent startup if enabled
+    if (runDiagram) {
+      addLog("Starting Diagram Agent (Independent Module)...", "info")
+      addLog("Diagram Agent is analyzing source document layout...", "cmd")
+      
+      // Simulate diagram agent running independently
+      setTimeout(() => {
+        addLog("Diagram Agent: Method is currently a placeholder. No diagram output will be returned.", "warn")
+        addLog("Diagram Agent process completed.", "ok")
+      }, 2500)
+    }
+
+    addLog(`Initiating presentation generation using ${selectedPresentation.toUpperCase()}...`, "info")
+    addLog(`Uploading file: ${fileRecord.name} (${fileRecord.size})`, "info")
+
+    try {
+      const jobId = await generate(fileRecord.fileObject, selectedPresentation)
+      addLog(`Generation job successfully started! Job ID: ${jobId}`, "ok")
+      addLog(`Waiting for backend compilation... (this might take a few minutes)`, "info")
+
+      let attempts = 0
+      const maxAttempts = 150
+      const poll = setInterval(async () => {
+        attempts++
+        if (attempts > maxAttempts) {
+          clearInterval(poll)
+          addLog("Generation timed out. Please check backend logs.", "warn")
+          setIsGenerating(false)
+          return
         }
-        
-        const loadedOutputs = await fetchOutputs()
-        setOutputTree(loadedOutputs)
-        
-        const loadedSlides = await fetchSlides()
-        setSlides(loadedSlides)
-        
-        const loadedLogs = await fetchLogs()
-        setLogs(loadedLogs)
 
-        const loadedFigures = await fetchFigures()
-        setFigures(loadedFigures)
-      } catch (err) {
-        console.error("Failed to load initial data", err)
-      }
+        try {
+          addLog(`Polling job status (Attempt ${attempts})...`, "cmd")
+          const result = await pollOutput(jobId)
+
+          if (result.status === "error") {
+            clearInterval(poll)
+            addLog(`Compilation failed: ${result.reason}`, "warn")
+            setIsGenerating(false)
+            alert(`Generation failed: ${result.reason}`)
+          } else if (result.status === "done") {
+            clearInterval(poll)
+            addLog(`Job completed! PDF generated successfully.`, "ok")
+            const url = URL.createObjectURL(result.blob)
+            setPdfUrl(url)
+            setActiveTab("presentation")
+            setIsGenerating(false)
+          } else {
+            addLog(`Job ${jobId} is still processing in the background...`, "info")
+          }
+        } catch (pollErr) {
+          addLog(`Polling connection error: ${pollErr instanceof Error ? pollErr.message : "Unknown error"}`, "warn")
+        }
+      }, 4000)
+    } catch (err) {
+      addLog(`Generation initialization failed: ${err instanceof Error ? err.message : "Unknown error"}`, "warn")
+      setIsGenerating(false)
+      alert(`Generation failed: ${err instanceof Error ? err.message : "Unknown error"}`)
     }
-    loadData()
-  }, [])
+  }
 
-  function toggleApproach(value: string) {
-    setSelectedApproaches((prev) => {
-      const next = new Set(prev)
-      if (next.has(value)) next.delete(value)
-      else next.add(value)
-      return next
-    })
+  function formatBytes(bytes: number, decimals = 2) {
+    if (bytes === 0) return "0 Bytes"
+    const k = 1024
+    const dm = decimals < 0 ? 0 : decimals
+    const sizes = ["Bytes", "KB", "MB", "GB"]
+    const i = Math.floor(Math.log(bytes) / Math.log(k))
+    return parseFloat((bytes / Math.pow(k, i)).toFixed(dm)) + " " + sizes[i]
+  }
+
+  function getFileType(fileName: string): WorkspaceFile["type"] {
+    const ext = fileName.split(".").pop()?.toLowerCase() || ""
+    if (ext === "pdf") return "pdf"
+    if (["doc", "docx"].includes(ext)) return "doc"
+    if (["md", "markdown"].includes(ext)) return "markdown"
+    if (["txt", "py", "js", "ts", "tsx", "html", "css", "c", "cpp"].includes(ext)) return "code"
+    if (["png", "jpg", "jpeg", "gif", "svg"].includes(ext)) return "image"
+    if (["csv", "xlsx", "xls", "json"].includes(ext)) return "data"
+    return "pdf"
   }
 
   async function handleUpload() {
     const input = document.createElement("input")
     input.type = "file"
-    input.onchange = async () => {
+    input.onchange = () => {
       const file = input.files?.[0]
       if (!file) return
-      try {
-        const result = await uploadFile(file)
-        const newFile: WorkspaceFile = {
-          id: result.id,
-          name: result.name,
-          type: result.type as WorkspaceFile["type"],
-          size: result.size,
-          path: result.path,
-        }
-        setFiles((prev) => [newFile, ...prev])
-        setSelectedInputId(newFile.id)
-      } catch (e) {
-        alert(`Upload failed: ${e instanceof Error ? e.message : "Unknown error"}`)
+
+      const newFileId = Math.random().toString(36).substring(7)
+      const newFile = {
+        id: newFileId,
+        name: file.name,
+        type: getFileType(file.name),
+        size: formatBytes(file.size),
+        fileObject: file,
       }
+
+      setFiles((prev) => [newFile, ...prev])
+      setSelectedFileId(newFileId)
     }
     input.click()
   }
 
-  async function handleGenerate() {
-    if (!selectedInputId || selectedApproaches.size === 0) return
-    setIsGenerating(true)
-    setActiveTab("diagram")
-
-    const sourceFile = files.find((f) => f.id === selectedInputId)
-    if (!sourceFile?.path) {
-      alert("Please upload a file first (file path missing).")
-      setIsGenerating(false)
-      return
-    }
-
-    try {
-      const result = await generatePresentation({
-        inputDir: "input",
-        sourceFile: sourceFile.path,
-        approaches: Array.from(selectedApproaches),
-        model,
-        llmConfig: config,
-      })
-
-      const created: GeneratedDiagram[] = result.diagrams.map((d) => ({
-        id: d.id,
-        name: d.name,
-        approach: d.approach,
-        createdAt: d.createdAt,
-        description: d.description,
-      }))
-
-      setDiagrams((prev) => [...created, ...prev])
-      if (created[0]) setSelectedDiagramId(created[0].id)
-
-      // Dynamically load the generated slides, outputs, and log outputs from the backend
-      try {
-        setSelectedOutputId(null)
-        const loadedOutputs = await fetchOutputs()
-        setOutputTree(loadedOutputs)
-        
-        const loadedSlides = await fetchSlides(sourceFile.path)
-        setSlides(loadedSlides)
-        
-        const loadedLogs = await fetchLogs()
-        setLogs(loadedLogs)
-
-        const loadedFigures = await fetchFigures()
-        setFigures(loadedFigures)
-      } catch (refreshErr) {
-        console.error("Failed to refresh output data after generation", refreshErr)
-      }
-    } catch (e) {
-      alert(`Generation failed: ${e instanceof Error ? e.message : "Unknown error"}`)
-    } finally {
-      setIsGenerating(false)
-    }
-  }
-
   return (
-    <div className="flex h-screen flex-col overflow-hidden bg-background text-foreground">
-      <AppHeader
-        onOpenSettings={() => setSettingsOpen(true)}
-      />
+    <div className="flex h-screen flex-col overflow-hidden bg-background text-foreground animate-in fade-in">
+      <AppHeader onOpenSettings={() => setSettingsOpen(true)} />
 
       <div className="flex min-h-0 flex-1 flex-col overflow-y-auto lg:flex-row lg:overflow-hidden">
-        <LeftPanel 
-          files={files} 
-          outputTree={outputTree} 
-          onUpload={handleUpload} 
-          onSelectOutput={(node) => setSelectedOutputId(node.id)}
-          selectedOutputId={selectedOutputId}
+        <LeftPanel
+          files={files}
+          selectedFileId={selectedFileId}
+          onSelectFile={setSelectedFileId}
+          onUpload={handleUpload}
+          selectedPresentation={selectedPresentation}
+          onSelectPresentation={setSelectedPresentation}
+          runDiagram={runDiagram}
+          onToggleDiagram={setRunDiagram}
+          onGenerate={handleGenerate}
+          isGenerating={isGenerating}
         />
 
         <main className="flex min-h-0 flex-1 flex-col">
@@ -227,35 +210,22 @@ export default function Page() {
             activeTab={activeTab}
             onTabChange={setActiveTab}
             backendStatus={backendStatus}
-            diagrams={diagrams}
-            selectedDiagramId={selectedDiagramId}
-            onSelectDiagram={setSelectedDiagramId}
-            slides={slides}
             logs={logs}
             pdfUrl={pdfUrl}
             onGenerate={handleGenerate}
             isGenerating={isGenerating}
-            figures={figures}
           />
         </main>
-
-        <RightPanel
-          files={files}
-          selectedInputId={selectedInputId}
-          onSelectInput={setSelectedInputId}
-          selectedApproaches={selectedApproaches}
-          onToggleApproach={toggleApproach}
-          onGenerate={handleGenerate}
-          isGenerating={isGenerating}
-        />
       </div>
 
       <LlmConfigDialog
         open={settingsOpen}
         onOpenChange={setSettingsOpen}
         config={config}
-        onSave={setConfig}
+        onSave={handleSaveConfig}
       />
     </div>
   )
 }
+
+
