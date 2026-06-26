@@ -10,7 +10,6 @@ import {
   FileTypeIcon,
   PresentationIcon,
   UploadCloudIcon,
-  WorkflowIcon,
   CheckIcon,
   SparklesIcon,
 } from "lucide-react"
@@ -36,10 +35,9 @@ type LeftPanelProps = {
   onUpload: () => void
   selectedPresentation: "kctv" | "autoslides"
   onSelectPresentation: (method: "kctv" | "autoslides") => void
-  runDiagram: boolean
-  onToggleDiagram: (checked: boolean) => void
   onGenerate: () => void
   isGenerating: boolean
+  className?: string
 }
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
@@ -57,17 +55,16 @@ export function LeftPanel({
   onUpload,
   selectedPresentation,
   onSelectPresentation,
-  runDiagram,
-  onToggleDiagram,
   onGenerate,
   isGenerating,
+  className,
 }: LeftPanelProps) {
   const canGenerate = selectedFileId !== null
 
   return (
-    <aside className="flex w-full shrink-0 flex-col border-b bg-card lg:h-full lg:w-80 lg:border-b-0 lg:border-r">
+    <aside className={cn("flex w-full shrink-0 flex-col bg-card", className)}>
       {/* Uploaded files / Source inputs */}
-      <div className="flex min-h-0 flex-1 flex-col overflow-y-auto lg:max-h-[40%]">
+      <div className="flex min-h-0 flex-1 flex-col overflow-y-auto lg:max-h-[50%]">
         <div className="flex items-center justify-between px-4 pt-4 pb-2">
           <h2 className="font-heading text-sm font-semibold">Source Documents</h2>
           <span className="rounded-full bg-muted px-2 py-0.5 text-xs text-muted-foreground">
@@ -79,14 +76,14 @@ export function LeftPanel({
           <button
             type="button"
             onClick={onUpload}
-            className="flex w-full flex-col items-center justify-center gap-1.5 rounded-lg border border-dashed border-border bg-background px-4 py-3 text-center transition-colors hover:border-primary/50 hover:bg-muted"
+            className="flex w-full flex-col items-center justify-center gap-1.5 rounded-lg border border-dashed border-border bg-background px-4 py-3 text-center transition-colors hover:border-primary/50 hover:bg-muted cursor-pointer"
           >
             <UploadCloudIcon className="size-4.5 text-muted-foreground" />
             <span className="text-xs font-medium">Click to browse file</span>
           </button>
         </div>
 
-        <div className="px-2 overflow-y-auto max-h-36 scrollbar-hide">
+        <div className="px-2 overflow-y-auto max-h-48 scrollbar-hide">
           <ul className="flex flex-col gap-1 pb-2">
             {files.map((file) => {
               const Icon = FILE_ICONS[file.type] ?? FileIcon
@@ -97,7 +94,7 @@ export function LeftPanel({
                     type="button"
                     onClick={() => onSelectFile(file.id)}
                     className={cn(
-                      "flex w-full items-center gap-2 rounded-md px-2.5 py-2 text-sm text-left transition-colors hover:bg-muted/80",
+                      "flex w-full items-center gap-2 rounded-md px-2.5 py-2 text-sm text-left transition-colors hover:bg-muted/80 cursor-pointer",
                       isSelected
                         ? "bg-primary/10 font-medium text-primary ring-1 ring-primary/20"
                         : "text-muted-foreground hover:text-foreground"
@@ -129,7 +126,7 @@ export function LeftPanel({
             type="button"
             onClick={() => onSelectPresentation("kctv")}
             className={cn(
-              "flex items-start gap-3 rounded-lg border p-3 text-left transition-colors hover:bg-muted/50 w-full",
+              "flex items-start gap-3 rounded-lg border p-3 text-left transition-colors hover:bg-muted/50 w-full cursor-pointer",
               selectedPresentation === "kctv" ? "border-primary bg-primary/5 ring-1 ring-primary/20" : "border-border"
             )}
           >
@@ -145,7 +142,7 @@ export function LeftPanel({
             type="button"
             onClick={() => onSelectPresentation("autoslides")}
             className={cn(
-              "flex items-start gap-3 rounded-lg border p-3 text-left transition-colors hover:bg-muted/50 w-full",
+              "flex items-start gap-3 rounded-lg border p-3 text-left transition-colors hover:bg-muted/50 w-full cursor-pointer",
               selectedPresentation === "autoslides" ? "border-primary bg-primary/5 ring-1 ring-primary/20" : "border-border"
             )}
           >
@@ -159,40 +156,11 @@ export function LeftPanel({
         </div>
       </div>
 
-      <Separator />
-
-      {/* Diagram Options */}
-      <div className="flex shrink-0 flex-col p-4 gap-2">
-        <SectionTitle>Diagram Options</SectionTitle>
-        <button
-          type="button"
-          onClick={() => onToggleDiagram(!runDiagram)}
-          className={cn(
-            "flex items-start gap-3 rounded-lg border p-3 text-left transition-colors hover:bg-muted/50 w-full",
-            runDiagram ? "border-primary bg-primary/5 ring-1 ring-primary/20" : "border-border"
-          )}
-        >
-          <WorkflowIcon className={cn("size-4.5 mt-0.5", runDiagram ? "text-primary" : "text-muted-foreground")} />
-          <div className="flex-1 min-w-0">
-            <div className="text-xs font-semibold text-foreground">Run Diagram Agent</div>
-            <div className="text-[10px] text-muted-foreground mt-0.5">Generate structure diagram (Placeholder)</div>
-          </div>
-          <span
-            className={cn(
-              "size-4.5 shrink-0 rounded border flex items-center justify-center transition-colors",
-              runDiagram ? "border-primary bg-primary text-primary-foreground" : "border-border"
-            )}
-          >
-            {runDiagram && <CheckIcon className="size-3" />}
-          </span>
-        </button>
-      </div>
-
       <div className="mt-auto p-4 bg-muted/20 border-t">
         <Button
           onClick={onGenerate}
           disabled={!canGenerate || isGenerating}
-          className="w-full gap-1.5"
+          className="w-full gap-1.5 cursor-pointer"
           size="lg"
         >
           <SparklesIcon className="size-4" />

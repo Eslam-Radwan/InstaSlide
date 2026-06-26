@@ -18,7 +18,6 @@ export default function Page() {
   const [files, setFiles] = React.useState<(WorkspaceFile & { fileObject: File })[]>([])
   const [selectedFileId, setSelectedFileId] = React.useState<string | null>(null)
   const [selectedPresentation, setSelectedPresentation] = React.useState<"kctv" | "autoslides">("kctv")
-  const [runDiagram, setRunDiagram] = React.useState(false)
   const [activeTab, setActiveTab] = React.useState("presentation")
   const [logs, setLogs] = React.useState<LogLine[]>([])
   const [pdfUrl, setPdfUrl] = React.useState<string | null>(null)
@@ -53,6 +52,12 @@ export default function Page() {
     return () => clearInterval(interval)
   }, [])
 
+  React.useEffect(() => {
+    if (typeof window !== "undefined" && window.innerWidth < 1024) {
+      setActiveTab("setup")
+    }
+  }, [])
+
   function handleSaveConfig(newConfig: LlmConfig) {
     localStorage.setItem("studio_api_key", newConfig.studioApiKey)
     setConfig(newConfig)
@@ -80,17 +85,7 @@ export default function Page() {
     setLogs([])
     setPdfUrl(null)
 
-    // Log diagram agent startup if enabled
-    if (runDiagram) {
-      addLog("Starting Diagram Agent (Independent Module)...", "info")
-      addLog("Diagram Agent is analyzing source document layout...", "cmd")
-      
-      // Simulate diagram agent running independently
-      setTimeout(() => {
-        addLog("Diagram Agent: Method is currently a placeholder. No diagram output will be returned.", "warn")
-        addLog("Diagram Agent process completed.", "ok")
-      }, 2500)
-    }
+
 
     addLog(`Initiating presentation generation using ${selectedPresentation.toUpperCase()}...`, "info")
     addLog(`Uploading file: ${fileRecord.name} (${fileRecord.size})`, "info")
@@ -187,21 +182,22 @@ export default function Page() {
     <div className="flex h-screen flex-col overflow-hidden bg-background text-foreground animate-in fade-in">
       <AppHeader onOpenSettings={() => setSettingsOpen(true)} />
 
-      <div className="flex min-h-0 flex-1 flex-col overflow-y-auto lg:flex-row lg:overflow-hidden">
-        <LeftPanel
-          files={files}
-          selectedFileId={selectedFileId}
-          onSelectFile={setSelectedFileId}
-          onUpload={handleUpload}
-          selectedPresentation={selectedPresentation}
-          onSelectPresentation={setSelectedPresentation}
-          runDiagram={runDiagram}
-          onToggleDiagram={setRunDiagram}
-          onGenerate={handleGenerate}
-          isGenerating={isGenerating}
-        />
+      <div className="flex min-h-0 flex-1 flex-col lg:flex-row lg:overflow-hidden">
+        {/* Desktop Sidebar */}
+        <div className="hidden lg:block lg:w-80 lg:shrink-0 lg:border-r">
+          <LeftPanel
+            files={files}
+            selectedFileId={selectedFileId}
+            onSelectFile={setSelectedFileId}
+            onUpload={handleUpload}
+            selectedPresentation={selectedPresentation}
+            onSelectPresentation={setSelectedPresentation}
+            onGenerate={handleGenerate}
+            isGenerating={isGenerating}
+          />
+        </div>
 
-        <main className="flex min-h-0 flex-1 flex-col">
+        <main className="flex min-h-0 flex-1 flex-col overflow-hidden">
           <CenterPanel
             activeTab={activeTab}
             onTabChange={setActiveTab}
@@ -210,6 +206,19 @@ export default function Page() {
             pdfUrl={pdfUrl}
             onGenerate={handleGenerate}
             isGenerating={isGenerating}
+            mobileLeftPanel={
+              <LeftPanel
+                files={files}
+                selectedFileId={selectedFileId}
+                onSelectFile={setSelectedFileId}
+                onUpload={handleUpload}
+                selectedPresentation={selectedPresentation}
+                onSelectPresentation={setSelectedPresentation}
+                onGenerate={handleGenerate}
+                isGenerating={isGenerating}
+                className="h-full border-0"
+              />
+            }
           />
         </main>
       </div>

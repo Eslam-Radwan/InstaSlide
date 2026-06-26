@@ -4,6 +4,7 @@ import {
   PresentationIcon,
   SparklesIcon,
   TerminalIcon,
+  FileTextIcon,
 } from "lucide-react"
 
 import { cn } from "@/lib/utils"
@@ -21,6 +22,7 @@ type CenterPanelProps = {
   pdfUrl: string | null
   onGenerate?: () => void
   isGenerating?: boolean
+  mobileLeftPanel?: React.ReactNode
 }
 
 const LEVEL_STYLES: Record<LogLine["level"], string> = {
@@ -38,6 +40,7 @@ export function CenterPanel({
   pdfUrl,
   onGenerate,
   isGenerating,
+  mobileLeftPanel,
 }: CenterPanelProps) {
   return (
     <Tabs
@@ -47,6 +50,10 @@ export function CenterPanel({
     >
       <div className="flex shrink-0 flex-wrap items-center justify-between gap-3 border-b bg-card px-4 py-2.5">
         <TabsList>
+          <TabsTrigger value="setup" className="lg:hidden">
+            <FileTextIcon data-icon="inline-start" className="size-4 mr-1.5" />
+            Setup
+          </TabsTrigger>
           <TabsTrigger value="presentation">
             <PresentationIcon data-icon="inline-start" />
             Presentation
@@ -89,6 +96,13 @@ export function CenterPanel({
           </span>
         </div>
       </div>
+
+      {/* Setup Tab Content (Mobile Only) */}
+      {mobileLeftPanel && (
+        <TabsContent value="setup" className="min-h-0 overflow-y-auto bg-card flex-1 flex flex-col h-full lg:hidden">
+          {mobileLeftPanel}
+        </TabsContent>
+      )}
 
       {/* Presentation Preview */}
       <TabsContent value="presentation" className="min-h-0 overflow-hidden bg-muted/30 flex-1 flex flex-col h-full">
