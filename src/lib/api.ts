@@ -1,36 +1,9 @@
-import type { LlmConfig } from "@/lib/studio-data"
-
 export const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:5000"
 
 export type LogLine = {
   time: string
   level: "info" | "ok" | "warn" | "cmd"
   text: string
-}
-
-export async function fetchConfig(studioApiKey: string): Promise<LlmConfig> {
-  const res = await fetch(`${API_BASE}/api/config`, {
-    headers: {
-      "Authorization": `Bearer ${studioApiKey}`,
-    },
-  })
-  if (!res.ok) throw new Error("Failed to fetch LLM config")
-  return {
-    studioApiKey: studioApiKey,
-  }
-}
-
-export async function saveConfig(config: LlmConfig): Promise<{ status: string }> {
-  const res = await fetch(`${API_BASE}/api/config`, {
-    method: "POST",
-    headers: {
-      "Authorization": `Bearer ${config.studioApiKey}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({}),
-  })
-  if (!res.ok) throw new Error("Failed to save LLM config")
-  return res.json()
 }
 
 export async function generate(file: File, method: string, studioApiKey: string): Promise<string> {

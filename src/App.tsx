@@ -9,7 +9,6 @@ import { LlmConfigDialog } from "@/components/studio/llm-config-dialog"
 import { type WorkspaceFile, type LlmConfig } from "@/lib/studio-data"
 import {
   API_BASE,
-  saveConfig,
   generate,
   pollOutput,
   type LogLine,
@@ -54,16 +53,9 @@ export default function Page() {
     return () => clearInterval(interval)
   }, [])
 
-  async function handleSaveConfig(newConfig: LlmConfig) {
-    try {
-      if (newConfig.studioApiKey) {
-        await saveConfig(newConfig)
-      }
-      localStorage.setItem("studio_api_key", newConfig.studioApiKey)
-      setConfig(newConfig)
-    } catch (err) {
-      alert(`Failed to verify key on backend: ${err instanceof Error ? err.message : "Unknown error"}`)
-    }
+  function handleSaveConfig(newConfig: LlmConfig) {
+    localStorage.setItem("studio_api_key", newConfig.studioApiKey)
+    setConfig(newConfig)
   }
 
   const addLog = (text: string, level: LogLine["level"] = "info") => {
