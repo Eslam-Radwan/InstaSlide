@@ -16,12 +16,7 @@ import {
 import { Field, FieldGroup, FieldLabel, FieldDescription } from "@/components/ui/field"
 import { Input } from "@/components/ui/input"
 
-export type LlmConfig = {
-  baseUrl: string
-  apiKey: string
-  modelName: string
-  studioApiKey: string
-}
+import { type LlmConfig } from "@/lib/studio-data"
 
 type LlmConfigDialogProps = {
   open: boolean
@@ -51,9 +46,9 @@ export function LlmConfigDialog({ open, onOpenChange, config, onSave }: LlmConfi
             <div className="flex size-9 items-center justify-center rounded-lg bg-primary/10 text-primary">
               <KeyRoundIcon className="size-4.5" />
             </div>
-            <DialogTitle>LLM Configuration</DialogTitle>
+            <DialogTitle>Studio Configuration</DialogTitle>
             <DialogDescription>
-              Connect a custom OpenAI-compatible endpoint. Credentials are stored in your local session only.
+              Enter your Studio API Key to authenticate with the backend.
             </DialogDescription>
           </DialogHeader>
 
@@ -69,42 +64,6 @@ export function LlmConfigDialog({ open, onOpenChange, config, onSave }: LlmConfi
                 autoComplete="off"
               />
               <FieldDescription>Required key to authenticate and authorize calls to the backend.</FieldDescription>
-            </Field>
-
-            <Field>
-              <FieldLabel htmlFor="base-url">OpenAI Base URL</FieldLabel>
-              <Input
-                id="base-url"
-                value={draft.baseUrl}
-                onChange={(e) => setDraft((d) => ({ ...d, baseUrl: e.target.value }))}
-                placeholder="https://api.openai.com/v1"
-                autoComplete="off"
-              />
-              <FieldDescription>The endpoint requests are routed to.</FieldDescription>
-            </Field>
-
-            <Field>
-              <FieldLabel htmlFor="api-key">API Key</FieldLabel>
-              <Input
-                id="api-key"
-                type="password"
-                value={draft.apiKey}
-                onChange={(e) => setDraft((d) => ({ ...d, apiKey: e.target.value }))}
-                placeholder="sk-••••••••••••••••••••"
-                autoComplete="off"
-              />
-            </Field>
-
-            <Field>
-              <FieldLabel htmlFor="model-name">Model Name</FieldLabel>
-              <Input
-                id="model-name"
-                value={draft.modelName}
-                onChange={(e) => setDraft((d) => ({ ...d, modelName: e.target.value }))}
-                placeholder="gpt-4o"
-                autoComplete="off"
-              />
-              <FieldDescription>Override the default model string.</FieldDescription>
             </Field>
           </FieldGroup>
 

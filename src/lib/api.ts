@@ -15,11 +15,7 @@ export async function fetchConfig(studioApiKey: string): Promise<LlmConfig> {
     },
   })
   if (!res.ok) throw new Error("Failed to fetch LLM config")
-  const data = await res.json()
   return {
-    baseUrl: data.openai_base_url || "",
-    apiKey: data.openai_api_key || "",
-    modelName: data.model_name || "",
     studioApiKey: studioApiKey,
   }
 }
@@ -31,11 +27,7 @@ export async function saveConfig(config: LlmConfig): Promise<{ status: string }>
       "Authorization": `Bearer ${config.studioApiKey}`,
       "Content-Type": "application/json",
     },
-    body: JSON.stringify({
-      openai_api_key: config.apiKey,
-      openai_base_url: config.baseUrl,
-      model_name: config.modelName,
-    }),
+    body: JSON.stringify({}),
   })
   if (!res.ok) throw new Error("Failed to save LLM config")
   return res.json()

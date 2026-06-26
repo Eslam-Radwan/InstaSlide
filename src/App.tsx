@@ -26,11 +26,11 @@ export default function Page() {
   const [isGenerating, setIsGenerating] = React.useState(false)
   const [settingsOpen, setSettingsOpen] = React.useState(false)
   const [backendStatus, setBackendStatus] = React.useState<"checking" | "online" | "offline">("checking")
-  const [config, setConfig] = React.useState<LlmConfig>({
-    baseUrl: "https://api.openai.com/v1",
-    apiKey: "",
-    modelName: "gpt-4o",
-    studioApiKey: "",
+  const [config, setConfig] = React.useState<LlmConfig>(() => {
+    const saved = localStorage.getItem("studio_api_key")
+    return {
+      studioApiKey: saved || "",
+    }
   })
 
   React.useEffect(() => {
@@ -56,10 +56,13 @@ export default function Page() {
 
   async function handleSaveConfig(newConfig: LlmConfig) {
     try {
-      await saveConfig(newConfig)
+      if (newConfig.studioApiKey) {
+        await saveConfig(newConfig)
+      }
+      localStorage.setItem("studio_api_key", newConfig.studioApiKey)
       setConfig(newConfig)
     } catch (err) {
-      alert(`Failed to save config on backend: ${err instanceof Error ? err.message : "Unknown error"}`)
+      alert(`Failed to verify key on backend: ${err instanceof Error ? err.message : "Unknown error"}`)
     }
   }
 
