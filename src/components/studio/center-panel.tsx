@@ -109,7 +109,8 @@ export function CenterPanel({
       <TabsContent value="presentation" className="min-h-0 overflow-hidden bg-muted/30 flex-1 flex flex-col h-full">
         {pdfUrl ? (
           <div className="flex h-full w-full flex-col p-4 gap-3 flex-1">
-            <div className="flex items-center justify-between gap-3">
+            {/* Desktop-only Header Bar */}
+            <div className="hidden lg:flex items-center justify-between gap-3">
               <div className="flex items-center gap-2">
                 <span className="size-2 rounded-full bg-emerald-500 animate-pulse" />
                 <span className="text-xs font-medium text-foreground">Generated Presentation PDF</span>
@@ -125,11 +126,32 @@ export function CenterPanel({
                 Open / Download PDF
               </a>
             </div>
+
+            {/* Desktop Live Preview */}
             <iframe
               src={pdfUrl}
-              className="h-full w-full flex-1 rounded-lg border bg-card shadow-sm"
+              className="hidden lg:block h-full w-full flex-1 rounded-lg border bg-card shadow-sm"
               title="Presentation View"
             />
+
+            {/* Mobile Fallback Card */}
+            <div className="flex flex-1 flex-col items-center justify-center p-8 text-center bg-card rounded-lg border shadow-sm lg:hidden h-full">
+              <PresentationIcon className="size-12 text-primary mb-3" />
+              <h3 className="font-heading text-base font-semibold">Mobile PDF Preview</h3>
+              <p className="mt-1 mb-5 text-xs text-muted-foreground max-w-[280px]">
+                Mobile browsers do not support embedding PDF previews. Tap below to view your presentation natively.
+              </p>
+              <a
+                href={pdfUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                download="presentation.pdf"
+                className={cn(buttonVariants({ variant: "default", size: "default" }), "w-full sm:w-auto gap-1.5 cursor-pointer")}
+              >
+                <Download className="size-4" />
+                Open Presentation PDF
+              </a>
+            </div>
           </div>
         ) : (
           <div className="flex flex-1 flex-col items-center justify-center p-8 text-center h-full">
