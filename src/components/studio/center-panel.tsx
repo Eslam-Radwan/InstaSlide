@@ -5,10 +5,11 @@ import {
   SparklesIcon,
   TerminalIcon,
   FileTextIcon,
+  Download,
 } from "lucide-react"
 
 import { cn } from "@/lib/utils"
-import { Button } from "@/components/ui/button"
+import { Button, buttonVariants } from "@/components/ui/button"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import * as React from "react"
@@ -107,10 +108,26 @@ export function CenterPanel({
       {/* Presentation Preview */}
       <TabsContent value="presentation" className="min-h-0 overflow-hidden bg-muted/30 flex-1 flex flex-col h-full">
         {pdfUrl ? (
-          <div className="h-full w-full p-4 flex-1">
+          <div className="flex h-full w-full flex-col p-4 gap-3 flex-1">
+            <div className="flex items-center justify-between gap-3">
+              <div className="flex items-center gap-2">
+                <span className="size-2 rounded-full bg-emerald-500 animate-pulse" />
+                <span className="text-xs font-medium text-foreground">Generated Presentation PDF</span>
+              </div>
+              <a
+                href={pdfUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                download="presentation.pdf"
+                className={cn(buttonVariants({ variant: "outline", size: "sm" }), "h-8 gap-1.5 cursor-pointer")}
+              >
+                <Download className="size-3.5" />
+                Open / Download PDF
+              </a>
+            </div>
             <iframe
               src={pdfUrl}
-              className="h-full w-full rounded-lg border bg-card shadow-sm"
+              className="h-full w-full flex-1 rounded-lg border bg-card shadow-sm"
               title="Presentation View"
             />
           </div>
