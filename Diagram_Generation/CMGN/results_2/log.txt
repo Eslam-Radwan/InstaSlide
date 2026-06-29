@@ -1,0 +1,136 @@
+2026-02-08 17:04:03,224:INFO: Namespace(batch_size=64, clamp_min=0.05, data_path='labeled_data/train_data_0_5000/', device=0, dim_word=50, dir_output='results_2/', emb_path='labeled_data/embedding/', end=5000, gcl=1, gcl_eta=0.3, gcl_lambda=0.001, gcn=1, gcn_layer_num=2, gcn_lr=0.0001, initializer_range=0.02, label_threshold=0.6, lr=0.0001, lstm_hidden=25, max_content_length=50, max_sentence_length=50, model_name='20230809_test', model_type='gcn', nepoch_no_imprv=3, nepochs=120, optimizer='adam', register=True, remove_edges=0, remove_nodes=0, rl=1, rl_lambda=0.01, seed=2, start=0, test_batch_size=64)
+2026-02-08 17:04:03,285:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:04:03,286:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:04:03,290:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:04:03,290:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:04:09,445:INFO: ---------Epoch 1 out of 120---------
+2026-02-08 17:34:14,409:INFO: Namespace(batch_size=64, clamp_min=0.05, data_path='labeled_data/train_data_0_5000/', device=0, dim_word=50, dir_output='results_2/', emb_path='labeled_data/embedding/', end=5000, gcl=1, gcl_eta=0.2, gcl_lambda=0.001, gcn=1, gcn_layer_num=2, gcn_lr=0.0001, initializer_range=0.02, label_threshold=0.6, lr=0.0001, lstm_hidden=25, max_content_length=50, max_sentence_length=50, model_name='20230809_test', model_type='gcn', nepoch_no_imprv=3, nepochs=120, optimizer='adam', register=True, remove_edges=0, remove_nodes=0, rl=1, rl_lambda=0.01, seed=2, start=0, test_batch_size=64)
+2026-02-08 17:34:14,433:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:34:14,435:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:34:14,436:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:34:14,436:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:34:17,243:INFO: ---------Epoch 1 out of 120---------
+2026-02-08 17:36:18,898:INFO: Namespace(batch_size=64, clamp_min=0.05, data_path='labeled_data/train_data_0_5000/', device=0, dim_word=50, dir_output='results_2/', emb_path='labeled_data/embedding/', end=5000, gcl=1, gcl_eta=0.2, gcl_lambda=0.001, gcn=1, gcn_layer_num=2, gcn_lr=0.0001, initializer_range=0.02, label_threshold=0.6, lr=0.0001, lstm_hidden=25, max_content_length=50, max_sentence_length=50, model_name='20230809_test', model_type='gcn', nepoch_no_imprv=3, nepochs=120, optimizer='adam', register=True, remove_edges=0, remove_nodes=0, rl=1, rl_lambda=0.01, seed=2, start=0, test_batch_size=64)
+2026-02-08 17:36:18,921:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:36:18,921:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:36:18,921:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:36:18,921:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:36:21,748:INFO: ---------Epoch 1 out of 120---------
+2026-02-08 17:39:52,885:INFO: Namespace(batch_size=64, clamp_min=0.05, data_path='labeled_data/train_data_0_5000/', device=0, dim_word=50, dir_output='results_2/', emb_path='labeled_data/embedding/', end=5000, gcl=1, gcl_eta=0.2, gcl_lambda=0.001, gcn=1, gcn_layer_num=2, gcn_lr=0.0001, initializer_range=0.02, label_threshold=0.6, lr=0.0001, lstm_hidden=25, max_content_length=50, max_sentence_length=50, model_name='20230809_test', model_type='gcn', nepoch_no_imprv=3, nepochs=120, optimizer='adam', register=True, remove_edges=0, remove_nodes=0, rl=1, rl_lambda=0.01, seed=2, start=0, test_batch_size=64)
+2026-02-08 17:39:52,904:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:39:52,904:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:39:52,906:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:39:52,906:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:39:55,744:INFO: ---------Epoch 1 out of 120---------
+2026-02-08 17:41:35,454:INFO: Namespace(batch_size=64, clamp_min=0.05, data_path='labeled_data/train_data_0_5000/', device=0, dim_word=50, dir_output='results_2/', emb_path='labeled_data/embedding/', end=5000, gcl=1, gcl_eta=0.2, gcl_lambda=0.001, gcn=1, gcn_layer_num=2, gcn_lr=0.0001, initializer_range=0.02, label_threshold=0.6, lr=0.0001, lstm_hidden=25, max_content_length=50, max_sentence_length=50, model_name='20230809_test', model_type='gcn', nepoch_no_imprv=3, nepochs=120, optimizer='adam', register=True, remove_edges=0, remove_nodes=0, rl=1, rl_lambda=0.01, seed=2, start=0, test_batch_size=64)
+2026-02-08 17:41:35,475:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:41:35,486:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:41:35,488:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:41:35,488:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-08 17:41:38,259:INFO: ---------Epoch 1 out of 120---------
+2026-02-08 17:57:43,246:INFO: loss: 11.71042
+2026-02-08 17:57:49,259:INFO: dev loss: 1.724679
+2026-02-08 17:59:41,250:INFO: 0.23073694891353597
+2026-02-08 17:59:41,292:INFO: new best score!!The checkpoint file has been updated.
+2026-02-08 17:59:41,292:INFO: ---------Epoch 2 out of 120---------
+2026-02-08 18:16:00,270:INFO: loss: 7.26272
+2026-02-08 18:16:06,275:INFO: dev loss: 1.695493
+2026-02-08 18:18:10,259:INFO: 0.3091983273225317
+2026-02-08 18:18:10,295:INFO: new best score!!The checkpoint file has been updated.
+2026-02-08 18:18:10,295:INFO: ---------Epoch 3 out of 120---------
+2026-02-08 18:34:26,634:INFO: loss: 7.25745
+2026-02-08 18:34:32,660:INFO: dev loss: 1.694417
+2026-02-08 18:36:44,380:INFO: 0.37009019028465867
+2026-02-08 18:36:44,402:INFO: new best score!!The checkpoint file has been updated.
+2026-02-08 18:36:44,402:INFO: ---------Epoch 4 out of 120---------
+2026-02-08 18:53:03,834:INFO: loss: 7.21084
+2026-02-08 18:53:09,540:INFO: dev loss: 1.691540
+2026-02-08 18:55:22,364:INFO: 0.3815872661319925
+2026-02-08 18:55:22,394:INFO: new best score!!The checkpoint file has been updated.
+2026-02-08 18:55:22,394:INFO: ---------Epoch 5 out of 120---------
+2026-02-08 19:11:47,985:INFO: loss: 7.08700
+2026-02-08 19:11:54,002:INFO: dev loss: 1.661891
+2026-02-08 19:14:08,835:INFO: 0.38235134918993485
+2026-02-08 19:14:08,865:INFO: new best score!!The checkpoint file has been updated.
+2026-02-08 19:14:08,865:INFO: ---------Epoch 6 out of 120---------
+2026-02-08 19:30:51,404:INFO: loss: 6.69256
+2026-02-08 19:30:57,412:INFO: dev loss: 1.428418
+2026-02-08 19:33:09,440:INFO: 0.4051592154518131
+2026-02-08 19:33:09,479:INFO: new best score!!The checkpoint file has been updated.
+2026-02-08 19:33:09,479:INFO: ---------Epoch 7 out of 120---------
+2026-02-08 19:50:11,482:INFO: loss: 6.31374
+2026-02-08 19:50:17,390:INFO: dev loss: 1.400071
+2026-02-08 19:52:27,716:INFO: 0.3828487257697358
+2026-02-08 19:52:27,716:INFO: ---------Epoch 8 out of 120---------
+2026-02-08 20:09:25,898:INFO: loss: 6.21485
+2026-02-08 20:09:31,871:INFO: dev loss: 1.391752
+2026-02-08 20:11:42,657:INFO: 0.3924616428865601
+2026-02-08 20:11:42,657:INFO: ---------Epoch 9 out of 120---------
+2026-02-08 20:28:43,189:INFO: loss: 6.17614
+2026-02-08 20:28:49,013:INFO: dev loss: 1.382186
+2026-02-08 20:31:01,673:INFO: 0.39306193026041675
+2026-02-10 20:01:12,387:INFO: Namespace(batch_size=64, clamp_min=0.05, data_path='labeled_data/train_data_0_5000/', device=0, dim_word=50, dir_output='results_2/', emb_path='labeled_data/embedding/', end=5000, gcl=1, gcl_eta=0.2, gcl_lambda=0.001, gcn=1, gcn_layer_num=2, gcn_lr=0.0001, initializer_range=0.02, label_threshold=0.6, lr=0.0001, lstm_hidden=25, max_content_length=50, max_sentence_length=50, model_name='20230809_test', model_type='gcn', nepoch_no_imprv=3, nepochs=120, optimizer='adam', register=True, remove_edges=0, remove_nodes=0, rl=1, rl_lambda=0.01, seed=2, start=0, test_batch_size=64)
+2026-02-10 20:01:12,403:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-10 20:01:12,403:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-10 20:01:12,420:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-10 20:01:12,420:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-10 20:01:14,617:INFO: ---------Epoch 1 out of 120---------
+2026-02-12 16:10:37,150:INFO: Namespace(batch_size=64, clamp_min=0.05, data_path='labeled_data/train_data_0_5000/', device=0, dim_word=50, dir_output='results_2/', emb_path='labeled_data/embedding/', end=5000, gcl=1, gcl_eta=0.2, gcl_lambda=0.001, gcn=1, gcn_layer_num=2, gcn_lr=0.0001, initializer_range=0.02, label_threshold=0.6, lr=0.0001, lstm_hidden=25, max_content_length=50, max_sentence_length=50, model_name='20230809_test', model_type='gcn', nepoch_no_imprv=10, nepochs=120, optimizer='adam', register=True, remove_edges=0, remove_nodes=0, rl=1, rl_lambda=0.01, seed=2, start=0, test_batch_size=64)
+2026-02-12 16:10:37,235:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-12 16:10:37,235:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-12 16:10:37,238:DEBUG: instantiating registered subclass relu of <class 'allennlp.nn.activations.Activation'>
+2026-02-12 16:10:37,238:DEBUG: instantiating registered subclass linear of <class 'allennlp.nn.activations.Activation'>
+2026-02-12 16:10:48,487:INFO: ---------Epoch 1 out of 120---------
+2026-02-12 16:49:38,911:INFO: loss: 11.71048
+2026-02-12 16:50:00,920:INFO: dev loss: 1.724635
+2026-02-12 16:55:10,347:INFO: 0.22554334625805197
+2026-02-12 16:55:10,449:INFO: new best score!!The checkpoint file has been updated.
+2026-02-12 16:55:10,450:INFO: ---------Epoch 2 out of 120---------
+2026-02-12 17:33:32,101:INFO: loss: 7.26610
+2026-02-12 17:33:55,588:INFO: dev loss: 1.695578
+2026-02-12 17:39:58,003:INFO: 0.3386920343315405
+2026-02-12 17:39:58,054:INFO: new best score!!The checkpoint file has been updated.
+2026-02-12 17:39:58,054:INFO: ---------Epoch 3 out of 120---------
+2026-02-12 18:18:18,853:INFO: loss: 7.26102
+2026-02-12 18:18:35,114:INFO: dev loss: 1.694370
+2026-02-12 18:24:11,254:INFO: 0.3681416877894613
+2026-02-12 18:24:11,348:INFO: new best score!!The checkpoint file has been updated.
+2026-02-12 18:24:11,348:INFO: ---------Epoch 4 out of 120---------
+2026-02-12 19:01:11,275:INFO: loss: 7.21835
+2026-02-12 19:01:28,485:INFO: dev loss: 1.691542
+2026-02-12 19:06:34,260:INFO: 0.3842508321413263
+2026-02-12 19:06:34,323:INFO: new best score!!The checkpoint file has been updated.
+2026-02-12 19:06:34,323:INFO: ---------Epoch 5 out of 120---------
+2026-02-12 19:43:34,988:INFO: loss: 7.07477
+2026-02-12 19:43:51,976:INFO: dev loss: 1.651492
+2026-02-12 19:49:16,148:INFO: 0.3820680556326971
+2026-02-12 19:49:16,148:INFO: ---------Epoch 6 out of 120---------
+2026-02-12 20:27:02,361:INFO: loss: 6.64113
+2026-02-12 20:27:18,610:INFO: dev loss: 1.422437
+2026-02-12 20:32:21,135:INFO: 0.39533770799316775
+2026-02-12 20:32:21,211:INFO: new best score!!The checkpoint file has been updated.
+2026-02-12 20:32:21,212:INFO: ---------Epoch 7 out of 120---------
+2026-02-12 21:10:53,130:INFO: loss: 6.30021
+2026-02-12 21:11:10,115:INFO: dev loss: 1.401028
+2026-02-12 21:16:46,369:INFO: 0.3902389891456653
+2026-02-12 21:16:46,369:INFO: ---------Epoch 8 out of 120---------
+2026-02-12 21:53:35,966:INFO: loss: 6.21440
+2026-02-12 21:53:50,626:INFO: dev loss: 1.394475
+2026-02-12 21:58:22,045:INFO: 0.3792878946550354
+2026-02-12 21:58:22,045:INFO: ---------Epoch 9 out of 120---------
+2026-02-12 22:33:22,097:INFO: loss: 6.18137
+2026-02-12 22:33:36,154:INFO: dev loss: 1.385002
+2026-02-12 22:38:05,308:INFO: 0.39406716122547464
+2026-02-12 22:38:05,308:INFO: ---------Epoch 10 out of 120---------
+2026-02-12 23:13:09,372:INFO: loss: 6.16318
+2026-02-12 23:13:23,657:INFO: dev loss: 1.377562
+2026-02-12 23:17:52,560:INFO: 0.3837123284789128
+2026-02-12 23:17:52,560:INFO: ---------Epoch 11 out of 120---------
+2026-02-12 23:52:49,231:INFO: loss: 6.13782
+2026-02-12 23:53:03,728:INFO: dev loss: 1.371177
+2026-02-12 23:57:23,985:INFO: 0.37886867996417534
+2026-02-12 23:57:23,985:INFO: ---------Epoch 12 out of 120---------
+2026-02-13 00:34:41,045:INFO: loss: 6.13124
+2026-02-13 00:35:07,556:INFO: dev loss: 1.365938
+2026-02-13 00:42:32,480:INFO: 0.3804681357489651
+2026-02-13 00:42:32,481:INFO: ---------Epoch 13 out of 120---------
