@@ -1,0 +1,3 @@
+#!d:\cmgn\mariamenv\scripts\python.exe
+from numba.pycc import main
+main()
