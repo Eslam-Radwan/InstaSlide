@@ -1,0 +1,1202 @@
+[
+  {
+    "paper_id": "icml20_824",
+    "conference": "icml20",
+    "idd": 824,
+    "title": "Margin-aware Adversarial Domain Adaptation with Optimal Transport"
+  },
+  {
+    "paper_id": "cvpr20_373",
+    "conference": "cvpr20",
+    "idd": 373,
+    "title": "End-to-End Optimization of Scene Layout"
+  },
+  {
+    "paper_id": "icml20_1018",
+    "conference": "icml20",
+    "idd": 1018,
+    "title": "Semi-Supervised Learning with Normalizing Flows"
+  },
+  {
+    "paper_id": "icml19_573",
+    "conference": "icml19",
+    "idd": 573,
+    "title": "Metropolis-Hastings Generative Adversarial Networks"
+  },
+  {
+    "paper_id": "icml20_82",
+    "conference": "icml20",
+    "idd": 82,
+    "title": "REALM: Retrieval-Augmented Language Model Pre-Training"
+  },
+  {
+    "paper_id": "cvpr20_178",
+    "conference": "cvpr20",
+    "idd": 178,
+    "title": "BlendedMVS: A Large-scale Dataset for Generalized Multi-view Stereo Networks"
+  },
+  {
+    "paper_id": "icml19_486",
+    "conference": "icml19",
+    "idd": 486,
+    "title": "A Dynamical Systems Perspective on Nesterov Acceleration"
+  },
+  {
+    "paper_id": "acl20_87",
+    "conference": "acl20",
+    "idd": 87,
+    "title": "Enhancing Answer Boundary Detection for Multilingual Machine Reading Comprehension"
+  },
+  {
+    "paper_id": "nips19_865",
+    "conference": "nips19",
+    "idd": 865,
+    "title": "Reconciling meta-learning and continual learning with online mixtures of tasks"
+  },
+  {
+    "paper_id": "acl18_200",
+    "conference": "acl18",
+    "idd": 200,
+    "title": "Zero-Shot Transfer Learning for Event Extraction"
+  },
+  {
+    "paper_id": "cvpr20_1464",
+    "conference": "cvpr20",
+    "idd": 1464,
+    "title": "OrigamiNet: Weakly-Supervised, Segmentation-Free, One-Step, Full Page Text Recognition by learning to unfold"
+  },
+  {
+    "paper_id": "cvpr20_140",
+    "conference": "cvpr20",
+    "idd": 140,
+    "title": "Non-line-of-sight Surface Reconstruction Using the Directional Light-cone Transform"
+  },
+  {
+    "paper_id": "cvpr20_57",
+    "conference": "cvpr20",
+    "idd": 57,
+    "title": "Leveraging Photometric Consistency over Time for Sparsely Supervised Hand-Object Reconstruction"
+  },
+  {
+    "paper_id": "fg15_0",
+    "conference": "fg15",
+    "idd": 0,
+    "title": "Lessons from Collecting a Million Biometric Samples"
+  },
+  {
+    "paper_id": "bmvc13_22",
+    "conference": "bmvc13",
+    "idd": 22,
+    "title": "Incremental Surface Extraction from Sparse Structure-from-Motion Point Clouds"
+  },
+  {
+    "paper_id": "icml20_637",
+    "conference": "icml20",
+    "idd": 637,
+    "title": "Ready Policy One: World Building Through Active Learning"
+  },
+  {
+    "paper_id": "icml20_853",
+    "conference": "icml20",
+    "idd": 853,
+    "title": "The Tree Ensemble Layer: Differentiability meets Conditional Computation"
+  },
+  {
+    "paper_id": "icml19_517",
+    "conference": "icml19",
+    "idd": 517,
+    "title": "Interpreting Adversarially Trained Convolutional Neural Networks"
+  },
+  {
+    "paper_id": "icml20_169",
+    "conference": "icml20",
+    "idd": 169,
+    "title": "Discriminative Adversarial Search for Abstractive Summarization"
+  },
+  {
+    "paper_id": "icml19_371",
+    "conference": "icml19",
+    "idd": 371,
+    "title": "Band-limited Training and Inference for Convolutional Neural Networks"
+  },
+  {
+    "paper_id": "acl20_415",
+    "conference": "acl20",
+    "idd": 415,
+    "title": "A Corpus for Large-Scale Phonetic Typology"
+  },
+  {
+    "paper_id": "icml20_303",
+    "conference": "icml20",
+    "idd": 303,
+    "title": "Improved Optimistic Algorithms for Logistic Bandits"
+  },
+  {
+    "paper_id": "icml20_221",
+    "conference": "icml20",
+    "idd": 221,
+    "title": "Decentralised Learning with Distributed Gradient Descent and Random Features "
+  },
+  {
+    "paper_id": "acl20_189",
+    "conference": "acl20",
+    "idd": 189,
+    "title": "Active Imitation Learning with Noisy Guidance"
+  },
+  {
+    "paper_id": "icml20_562",
+    "conference": "icml20",
+    "idd": 562,
+    "title": "VFlow: More Expressive Generative Flows with Variational Data Augmentation"
+  },
+  {
+    "paper_id": "icml19_561",
+    "conference": "icml19",
+    "idd": 561,
+    "title": "Unifying Orthogonal Monte Carlo Methods"
+  },
+  {
+    "paper_id": "iclr20_46",
+    "conference": "iclr20",
+    "idd": 46,
+    "title": "REINFORCEMENT LEARNING ALGORITHMS"
+  },
+  {
+    "paper_id": "acl20_570",
+    "conference": "acl20",
+    "idd": 570,
+    "title": "Amalgamation of protein sequence, structure and textual information for improving protein-protein interaction identification"
+  },
+  {
+    "paper_id": "icml19_329",
+    "conference": "icml19",
+    "idd": 329,
+    "title": "End-to-End Probabilistic Inference for Nonstationary Audio Analysis"
+  },
+  {
+    "paper_id": "acl20_141",
+    "conference": "acl20",
+    "idd": 141,
+    "title": "Reasoning with Latent Structure Refinement for Document-Level Relation Extraction"
+  },
+  {
+    "paper_id": "iclr20_482",
+    "conference": "iclr20",
+    "idd": 482,
+    "title": "REINFORCED ACTIVE LEARNING FOR IMAGE SEGMENTATION"
+  },
+  {
+    "paper_id": "iclr20_338",
+    "conference": "iclr20",
+    "idd": 338,
+    "title": "GraphSAINT: GRAPH SAMPLING BASED INDUCTIVE LEARNING METHOD"
+  },
+  {
+    "paper_id": "icml20_454",
+    "conference": "icml20",
+    "idd": 454,
+    "title": "Neural Topic Modeling with Continual Lifelong Learning"
+  },
+  {
+    "paper_id": "acl20_202",
+    "conference": "acl20",
+    "idd": 202,
+    "title": "XtremeDistil: Multi-stage Distillation for Massive Multilingual Models"
+  },
+  {
+    "paper_id": "acl18_16",
+    "conference": "acl18",
+    "idd": 16,
+    "title": "Obtaining Reliable Human Ratings of Valence, Arousal, and Dominance for 20,000 English Words"
+  },
+  {
+    "paper_id": "cvpr20_289",
+    "conference": "cvpr20",
+    "idd": 289,
+    "title": "Learning Multi-Granular Hypergraphs for Video-Based Person Re-Identification"
+  },
+  {
+    "paper_id": "nips18_55",
+    "conference": "nips18",
+    "idd": 55,
+    "title": "Recurrent Transformer Networks for Semantic Correspondence"
+  },
+  {
+    "paper_id": "icml19_491",
+    "conference": "icml19",
+    "idd": 491,
+    "title": "Active Learning for Probabilistic Structured Prediction of Cuts and Matchings"
+  },
+  {
+    "paper_id": "cvpr20_355",
+    "conference": "cvpr20",
+    "idd": 355,
+    "title": "From Patches to Pictures (PaQ-2-PiQ): Mapping the Perceptual Space of Picture Quality"
+  },
+  {
+    "paper_id": "icml20_678",
+    "conference": "icml20",
+    "idd": 678,
+    "title": "Poisson Learning: Graph Based Semi-Supervised Learning  At Very Low Label Rates"
+  },
+  {
+    "paper_id": "icml20_245",
+    "conference": "icml20",
+    "idd": 245,
+    "title": "Structured Policy Iteration for Linear Quadratic Regulator"
+  },
+  {
+    "paper_id": "cvpr20_1009",
+    "conference": "cvpr20",
+    "idd": 1009,
+    "title": "G-TAD: Sub-Graph Localization for Temporal Action Detection"
+  },
+  {
+    "paper_id": "acl20_249",
+    "conference": "acl20",
+    "idd": 249,
+    "title": "Weight Poisoning Attacks on Pre-trained Models"
+  },
+  {
+    "paper_id": "acl20_747",
+    "conference": "acl20",
+    "idd": 747,
+    "title": "Unsupervised Cross-lingual Representation Learning at Scale"
+  },
+  {
+    "paper_id": "acl20_340",
+    "conference": "acl20",
+    "idd": 340,
+    "title": "Relation-Aware Collaborative Learning for Unified Aspect-Based Sentiment Analysis"
+  },
+  {
+    "paper_id": "cvpr20_860",
+    "conference": "cvpr20",
+    "idd": 860,
+    "title": "Towards Global Explanations of Convolutional Neural Networks with Concept Attribution"
+  },
+  {
+    "paper_id": "iclr20_193",
+    "conference": "iclr20",
+    "idd": 193,
+    "title": "OLD DOG NEW TRICKS! ON TRAINING KNOWLEDGE GRAPH EMBEDDINGS"
+  },
+  {
+    "paper_id": "cvpr20_231",
+    "conference": "cvpr20",
+    "idd": 231,
+    "title": "Dynamic Convolutions: Exploiting Spatial Sparsity for Faster Inference"
+  },
+  {
+    "paper_id": "cvpr20_806",
+    "conference": "cvpr20",
+    "idd": 806,
+    "title": "Fashion Editing with Adversarial Parsing Learning"
+  },
+  {
+    "paper_id": "acl18_191",
+    "conference": "acl18",
+    "idd": 191,
+    "title": "Syntax for Semantic Role Labeling, To Be, Or Not To Be"
+  },
+  {
+    "paper_id": "icml19_525",
+    "conference": "icml19",
+    "idd": 525,
+    "title": "Understanding the Impact of Entropy on Policy Optimization"
+  },
+  {
+    "paper_id": "icml20_856",
+    "conference": "icml20",
+    "idd": 856,
+    "title": "Statistically Efficient Off-Policy Policy Gradients"
+  },
+  {
+    "paper_id": "acl18_182",
+    "conference": "acl18",
+    "idd": 182,
+    "title": "Stock Movement Prediction from Tweets and Historical Prices"
+  },
+  {
+    "paper_id": "cvpr20_95",
+    "conference": "cvpr20",
+    "idd": 95,
+    "title": "Single-step Adversarial training with Dropout Scheduling"
+  },
+  {
+    "paper_id": "icml20_238",
+    "conference": "icml20",
+    "idd": 238,
+    "title": "Parametric Gaussian Process Regressors"
+  },
+  {
+    "paper_id": "iclr20_231",
+    "conference": "iclr20",
+    "idd": 231,
+    "title": "PRETRAINED ENCYCLOPEDIA: WEAKLY SUPERVISED KNOWLEDGE-PRETRAINED LANGUAGE MODEL"
+  },
+  {
+    "paper_id": "acl20_111",
+    "conference": "acl20",
+    "idd": 111,
+    "title": "KLEJ: Comprehensive Benchmark for Polish Language Understanding"
+  },
+  {
+    "paper_id": "iclr20_34",
+    "conference": "iclr20",
+    "idd": 34,
+    "title": "DISCRETE SPEECH REPRESENTATIONS"
+  },
+  {
+    "paper_id": "icml19_353",
+    "conference": "icml19",
+    "idd": 353,
+    "title": "Traditional and Heavy Tailed Self Regularization in Neural Network Models"
+  },
+  {
+    "paper_id": "icml20_845",
+    "conference": "icml20",
+    "idd": 845,
+    "title": "The Implicit Regularization of Stochastic Gradient Flow for Least Squares"
+  },
+  {
+    "paper_id": "icml20_452",
+    "conference": "icml20",
+    "idd": 452,
+    "title": "Deep k-NN for Noisy Labels"
+  },
+  {
+    "paper_id": "acl18_184",
+    "conference": "acl18",
+    "idd": 184,
+    "title": "Visual Attention Model for Name Tagging in Multimodal Social Media"
+  },
+  {
+    "paper_id": "cvpr10_11",
+    "conference": "cvpr10",
+    "idd": 11,
+    "title": "A Novel Riemannian Framework for Shape Analysis of 3D Objects"
+  },
+  {
+    "paper_id": "cvpr20_1160",
+    "conference": "cvpr20",
+    "idd": 1160,
+    "title": "Equalization Loss for Long-Tailed Object Recognition"
+  },
+  {
+    "paper_id": "iclr20_162",
+    "conference": "iclr20",
+    "idd": 162,
+    "title": "MONOTONIC MULTIHEAD ATTENTION"
+  },
+  {
+    "paper_id": "icml20_979",
+    "conference": "icml20",
+    "idd": 979,
+    "title": "Encoding Musical Style with Transformer Autoencoders"
+  },
+  {
+    "paper_id": "iclr20_217",
+    "conference": "iclr20",
+    "idd": 217,
+    "title": "INTRIGUING PROPERTIES OF ADVERSARIAL TRAINING AT SCALE"
+  },
+  {
+    "paper_id": "iclr20_105",
+    "conference": "iclr20",
+    "idd": 105,
+    "title": "GLAD: LEARNING SPARSE GRAPH RECOVERY"
+  },
+  {
+    "paper_id": "icml20_686",
+    "conference": "icml20",
+    "idd": 686,
+    "title": "Causal Effect Estimation and Optimal Dose Suggestions in Mobile Health  International Conference on Machine Learning (ICML 2020)"
+  },
+  {
+    "paper_id": "cvpr20_1242",
+    "conference": "cvpr20",
+    "idd": 1242,
+    "title": "Semi-Supervised Semantic Segmentation with Cross-Consistency Training"
+  },
+  {
+    "paper_id": "icml20_506",
+    "conference": "icml20",
+    "idd": 506,
+    "title": "Rigging the Lottery: Making All Tickets Winners"
+  },
+  {
+    "paper_id": "icml20_903",
+    "conference": "icml20",
+    "idd": 903,
+    "title": "Multigrid Neural Memory"
+  },
+  {
+    "paper_id": "icml19_697",
+    "conference": "icml19",
+    "idd": 697,
+    "title": "What is the Effect of Importance Weighting in Deep Learning?"
+  },
+  {
+    "paper_id": "cvpr20_242",
+    "conference": "cvpr20",
+    "idd": 242,
+    "title": "3D-ZeF: A 3D Zebrafish Tracking Benchmark Dataset"
+  },
+  {
+    "paper_id": "icml20_441",
+    "conference": "icml20",
+    "idd": 441,
+    "title": "Cost-Effective Interactive Attention Learning with Neural Attention Processes"
+  },
+  {
+    "paper_id": "icml20_224",
+    "conference": "icml20",
+    "idd": 224,
+    "title": "Self-supervised Label Augmentation via Input Transformations"
+  },
+  {
+    "paper_id": "acl20_719",
+    "conference": "acl20",
+    "idd": 719,
+    "title": "Rationalizing Medical Relation Prediction from Corpus-level Statistics"
+  },
+  {
+    "paper_id": "cvpr20_1068",
+    "conference": "cvpr20",
+    "idd": 1068,
+    "title": "NMS by Representative Region: Towards Crowded Pedestrian Detection by Proposal Pairing"
+  },
+  {
+    "paper_id": "icml20_746",
+    "conference": "icml20",
+    "idd": 746,
+    "title": "Domain Adaptive Imitation Learning"
+  },
+  {
+    "paper_id": "acl20_64",
+    "conference": "acl20",
+    "idd": 64,
+    "title": "USR: An Unsupervised and Reference Free Evaluation Metric for Dialog Generation"
+  },
+  {
+    "paper_id": "cvpr20_1283",
+    "conference": "cvpr20",
+    "idd": 1283,
+    "title": "TBT: Targeted Neural Network Attack with Bit Trojan"
+  },
+  {
+    "paper_id": "cvpr20_889",
+    "conference": "cvpr20",
+    "idd": 889,
+    "title": "Spatial Pyramid Based Graph Reasoning for Semantic Segmentation"
+  },
+  {
+    "paper_id": "icml20_1029",
+    "conference": "icml20",
+    "idd": 1029,
+    "title": "Time-Consistent Self-Supervision for Semi-Supervised Learning"
+  },
+  {
+    "paper_id": "nips18_108",
+    "conference": "nips18",
+    "idd": 108,
+    "title": "Boosting Black Box Variational Inference"
+  },
+  {
+    "paper_id": "acl20_530",
+    "conference": "acl20",
+    "idd": 530,
+    "title": "Contextual Neural Machine Translation Improves Translation of Cataphoric Pronouns"
+  },
+  {
+    "paper_id": "cvpr20_946",
+    "conference": "cvpr20",
+    "idd": 946,
+    "title": "Explainable Object-induced Action Decision for Autonomous Vehicles"
+  },
+  {
+    "paper_id": "cvpr20_214",
+    "conference": "cvpr20",
+    "idd": 214,
+    "title": "AdaBits: Neural Network Quantization with Adaptive Bit-Widths"
+  },
+  {
+    "paper_id": "acl20_361",
+    "conference": "acl20",
+    "idd": 361,
+    "title": "A Self-Training Method for Machine Reading Comprehension with Soft Evidence Extraction"
+  },
+  {
+    "paper_id": "acl20_246",
+    "conference": "acl20",
+    "idd": 246,
+    "title": "Showing Your Work Doesn’t Always Work"
+  },
+  {
+    "paper_id": "icml19_236",
+    "conference": "icml19",
+    "idd": 236,
+    "title": "A Framework for Bayesian Optimization in Embedded Subspaces"
+  },
+  {
+    "paper_id": "acl18_14",
+    "conference": "acl18",
+    "idd": 14,
+    "title": "Retrieve, Rerank and Rewrite: Soft Template Based Neural Summarization"
+  },
+  {
+    "paper_id": "cvpr20_789",
+    "conference": "cvpr20",
+    "idd": 789,
+    "title": "C-Flow: Conditional Generative Flow Models for Images and 3D Point Clouds"
+  },
+  {
+    "paper_id": "cvpr20_1017",
+    "conference": "cvpr20",
+    "idd": 1017,
+    "title": "Action Genome: Actions as Compositions of Spatio-temporal Scene Graphs"
+  },
+  {
+    "paper_id": "cvpr20_257",
+    "conference": "cvpr20",
+    "idd": 257,
+    "title": "Google Landmarks Dataset v2 - A Large-Scale Benchmark for Instance-Level Recognition and Retrieval"
+  },
+  {
+    "paper_id": "icml20_389",
+    "conference": "icml20",
+    "idd": 389,
+    "title": "Efficient Intervention Design for Causal Discovery with Latents"
+  },
+  {
+    "paper_id": "icml20_301",
+    "conference": "icml20",
+    "idd": 301,
+    "title": "A Generative Model for Molecular Distance Geometry"
+  },
+  {
+    "paper_id": "nips19_794",
+    "conference": "nips19",
+    "idd": 794,
+    "title": "Glyce: Glyph-vectors for Chinese Character Representations"
+  },
+  {
+    "paper_id": "acl20_707",
+    "conference": "acl20",
+    "idd": 707,
+    "title": "Iterative Edit-Based Unsupervised Sentence Simplification"
+  },
+  {
+    "paper_id": "acl20_607",
+    "conference": "acl20",
+    "idd": 607,
+    "title": "Semi-Supervised Semantic Dependency Parsing Using CRF Autoencoders"
+  },
+  {
+    "paper_id": "icml20_1003",
+    "conference": "icml20",
+    "idd": 1003,
+    "title": "Inductive-bias-driven Reinforcement Learning for Efficient Schedules in Heterogeneous Clusters"
+  },
+  {
+    "paper_id": "acl20_134",
+    "conference": "acl20",
+    "idd": 134,
+    "title": "Fast and Accurate Non-Projective Dependency Tree Linearization"
+  },
+  {
+    "paper_id": "cvpr20_334",
+    "conference": "cvpr20",
+    "idd": 334,
+    "title": "TDAN: Temporally-Deformable Alignment Network for Video Super-Resolution"
+  },
+  {
+    "paper_id": "nips19_633",
+    "conference": "nips19",
+    "idd": 633,
+    "title": "Counting the Optimal Solutions in Graphical Models"
+  },
+  {
+    "paper_id": "acl20_305",
+    "conference": "acl20",
+    "idd": 305,
+    "title": "Dynamic Online Conversation Recommendation"
+  },
+  {
+    "paper_id": "cvpr20_274",
+    "conference": "cvpr20",
+    "idd": 274,
+    "title": "Bringing Old Photos Back to Life"
+  },
+  {
+    "paper_id": "acl20_44",
+    "conference": "acl20",
+    "idd": 44,
+    "title": "A Three-Parameter Rank-Frequency Relation in Natural Languages"
+  },
+  {
+    "paper_id": "icml20_378",
+    "conference": "icml20",
+    "idd": 378,
+    "title": "Almost Tune-Free Variance Reduction"
+  },
+  {
+    "paper_id": "icml20_574",
+    "conference": "icml20",
+    "idd": 574,
+    "title": "GNN-FiLM: Graph Neural Networks with Feature-wise Linear Modulation"
+  },
+  {
+    "paper_id": "acl20_737",
+    "conference": "acl20",
+    "idd": 737,
+    "title": "Phonetic and Visual Priors for Decipherment of Informal Romanization"
+  },
+  {
+    "paper_id": "cvpr20_653",
+    "conference": "cvpr20",
+    "idd": 653,
+    "title": "Siam R-CNN: Visual Tracking by Re-Detection"
+  },
+  {
+    "paper_id": "icml20_196",
+    "conference": "icml20",
+    "idd": 196,
+    "title": "Closing the convergence gap of SGD without replacement"
+  },
+  {
+    "paper_id": "acl20_459",
+    "conference": "acl20",
+    "idd": 459,
+    "title": "Storytelling with Dialogue: A Critical Role Dungeons and Dragons Dataset"
+  },
+  {
+    "paper_id": "acl20_40",
+    "conference": "acl20",
+    "idd": 40,
+    "title": "Multiscale Collaborative Deep Models for Neural Machine Translation"
+  },
+  {
+    "paper_id": "icml20_339",
+    "conference": "icml20",
+    "idd": 339,
+    "title": "Hierarchical Generation of Molecular Graphs using Structural Motifs"
+  },
+  {
+    "paper_id": "acl18_177",
+    "conference": "acl18",
+    "idd": 177,
+    "title": "Multi-Passage Machine Reading Comprehension with Cross-Passage Answer Verification"
+  },
+  {
+    "paper_id": "icml19_32",
+    "conference": "icml19",
+    "idd": 32,
+    "title": "TapNet: Neural Network Augmented with Task-Adaptive Projection for Few-Shot Learning "
+  },
+  {
+    "paper_id": "cvpr20_1341",
+    "conference": "cvpr20",
+    "idd": 1341,
+    "title": "Conditional Gaussian Distribution Learning for Open Set Recognition"
+  },
+  {
+    "paper_id": "nips19_933",
+    "conference": "nips19",
+    "idd": 933,
+    "title": "BatchBALD: Efficient and Diverse Batch Acquisition for Deep Bayesian Active Learning"
+  },
+  {
+    "paper_id": "icml20_867",
+    "conference": "icml20",
+    "idd": 867,
+    "title": "Understanding and Stabilizing GANs’ Training Dynamics using Control Theory"
+  },
+  {
+    "paper_id": "cvpr20_1023",
+    "conference": "cvpr20",
+    "idd": 1023,
+    "title": "Neural Architecture Search for Lightweight Non-Local Networks"
+  },
+  {
+    "paper_id": "cvpr20_1322",
+    "conference": "cvpr20",
+    "idd": 1322,
+    "title": "IDA-3D: Instance-Depth-Aware 3D Object Detection from Stereo Vision for Autonomous Driving"
+  },
+  {
+    "paper_id": "cvpr20_430",
+    "conference": "cvpr20",
+    "idd": 430,
+    "title": "ScrabbleGAN: Semi-Supervised Varying Length Handwritten Text Generation"
+  },
+  {
+    "paper_id": "cvpr20_851",
+    "conference": "cvpr20",
+    "idd": 851,
+    "title": "Boosting Semantic Human Matting with Coarse Annotations"
+  },
+  {
+    "paper_id": "cvpr20_1185",
+    "conference": "cvpr20",
+    "idd": 1185,
+    "title": "DOPS: Learning to Detect 3D Objects and Predict their 3D Shapes"
+  },
+  {
+    "paper_id": "cvpr20_294",
+    "conference": "cvpr20",
+    "idd": 294,
+    "title": "Camera Trace Erasing"
+  },
+  {
+    "paper_id": "acl20_555",
+    "conference": "acl20",
+    "idd": 555,
+    "title": "Leveraging Graph to Improve Abstractive Multi-Document Summarization"
+  },
+  {
+    "paper_id": "acl20_182",
+    "conference": "acl20",
+    "idd": 182,
+    "title": "“None of the Above”: Measure Uncertainty in Dialog Response Retrieval"
+  },
+  {
+    "paper_id": "icml20_657",
+    "conference": "icml20",
+    "idd": 657,
+    "title": "Taylor Expansion Policy Optimization"
+  },
+  {
+    "paper_id": "iclr20_339",
+    "conference": "iclr20",
+    "idd": 339,
+    "title": "CIALIZE IT FOR EFFICIENT DEPLOYMENT"
+  },
+  {
+    "paper_id": "icml20_18",
+    "conference": "icml20",
+    "idd": 18,
+    "title": "Temporal Phenotyping using Deep Predictive Clustering of Disease Progression"
+  },
+  {
+    "paper_id": "icml19_463",
+    "conference": "icml19",
+    "idd": 463,
+    "title": "EigenDamage: Structured Pruning in the Kronecker-Factored Eigenbasis"
+  },
+  {
+    "paper_id": "nips19_259",
+    "conference": "nips19",
+    "idd": 259,
+    "title": "Qsparse-local-SGD: Distributed SGD with Quantization, Sparsification and Local Computations"
+  },
+  {
+    "paper_id": "icml20_768",
+    "conference": "icml20",
+    "idd": 768,
+    "title": "A Natural Lottery Ticket Winner: Reinforcement Learning with Ordinary Neural Circuits"
+  },
+  {
+    "paper_id": "eccv14_4",
+    "conference": "eccv14",
+    "idd": 4,
+    "title": "30Hz Object Detection with DPM V5"
+  },
+  {
+    "paper_id": "cvpr20_421",
+    "conference": "cvpr20",
+    "idd": 421,
+    "title": "G2L-Net: Global to Local Network for Real-Time 6D Pose Estimation With Embedding Vector Features"
+  },
+  {
+    "paper_id": "icml19_695",
+    "conference": "icml19",
+    "idd": 695,
+    "title": "MeanSum : A Neural Model for Unsupervised  Multi-Document Abstractive Summarization"
+  },
+  {
+    "paper_id": "cvpr20_1244",
+    "conference": "cvpr20",
+    "idd": 1244,
+    "title": "What Makes Training Multi-modal Classification Networks Hard?"
+  },
+  {
+    "paper_id": "icml19_390",
+    "conference": "icml19",
+    "idd": 390,
+    "title": "Trajectory-Based Off-Policy Deep Reinforcement Learning"
+  },
+  {
+    "paper_id": "acl18_311",
+    "conference": "acl18",
+    "idd": 311,
+    "title": "Leveraging distributed representations and lexico-syntactic fixedness for token-level prediction of the idiomaticity of English verb-noun combinations"
+  },
+  {
+    "paper_id": "acl18_370",
+    "conference": "acl18",
+    "idd": 370,
+    "title": "Split and Rephrase: Better Evaluation and a Stronger Baseline"
+  },
+  {
+    "paper_id": "eccv14_27",
+    "conference": "eccv14",
+    "idd": 27,
+    "title": "A Closer Look at Context: From Coxels to the Contextual Emergence of Object Saliency"
+  },
+  {
+    "paper_id": "cvpr20_121",
+    "conference": "cvpr20",
+    "idd": 121,
+    "title": "Achieving Robustness in the Wild via Adversarial Mixing With Disentangled Representations"
+  },
+  {
+    "paper_id": "acl20_354",
+    "conference": "acl20",
+    "idd": 354,
+    "title": "Learning Implicit Text Generation via Feature Matching"
+  },
+  {
+    "paper_id": "icml20_434",
+    "conference": "icml20",
+    "idd": 434,
+    "title": "Learning for Dose Allocation in Adaptive Clinical Trials with Safety Constraints"
+  },
+  {
+    "paper_id": "icml20_109",
+    "conference": "icml20",
+    "idd": 109,
+    "title": "Unsupervised Speech Decomposition via Triple Information Bottleneck"
+  },
+  {
+    "paper_id": "eccv12_35",
+    "conference": "eccv12",
+    "idd": 35,
+    "title": "A Three-Layered Approach to Facade Parsing"
+  },
+  {
+    "paper_id": "iclr20_244",
+    "conference": "iclr20",
+    "idd": 244,
+    "title": "WORKS FOR LARGE-SCALE KNOWLEDGE GRAPH REASONING"
+  },
+  {
+    "paper_id": "icml20_546",
+    "conference": "icml20",
+    "idd": 546,
+    "title": "VideoOneNet: Bidirectional Convolutional Recurrent OneNet with Trainable Data Steps for Video Processing"
+  },
+  {
+    "paper_id": "acl20_664",
+    "conference": "acl20",
+    "idd": 664,
+    "title": "Improving Image Captioning with Better Use of Caption"
+  },
+  {
+    "paper_id": "bmvc12_24",
+    "conference": "bmvc12",
+    "idd": 24,
+    "title": "Let the Shape Speak - Discriminative Face Alignment using Conjugate Priors"
+  },
+  {
+    "paper_id": "acl20_168",
+    "conference": "acl20",
+    "idd": 168,
+    "title": "Learning to Update Natural Language Comments Based on Code Changes"
+  },
+  {
+    "paper_id": "icml19_262",
+    "conference": "icml19",
+    "idd": 262,
+    "title": "HyperGAN: A Generative Model for Diverse, Performant Neural Networks"
+  },
+  {
+    "paper_id": "cvpr20_1232",
+    "conference": "cvpr20",
+    "idd": 1232,
+    "title": "Learning from Synthetic Animals"
+  },
+  {
+    "paper_id": "naacl19_420",
+    "conference": "naacl19",
+    "idd": 420,
+    "title": "Probing the Need for Visual Context in Multimodal Machine Translation"
+  },
+  {
+    "paper_id": "icml20_470",
+    "conference": "icml20",
+    "idd": 470,
+    "title": "Adversarial Mutual Information for Text Generation"
+  },
+  {
+    "paper_id": "cvpr20_816",
+    "conference": "cvpr20",
+    "idd": 816,
+    "title": "Unpaired Portrait Drawing Generation via Asymmetric Cycle Mapping"
+  },
+  {
+    "paper_id": "acl20_489",
+    "conference": "acl20",
+    "idd": 489,
+    "title": "A Re-evaluation of Knowledge Graph Completion Methods"
+  },
+  {
+    "paper_id": "icml19_700",
+    "conference": "icml19",
+    "idd": 700,
+    "title": "On the Feasibility of Learning, Rather than Assuming, Human Biases for Reward Inference"
+  },
+  {
+    "paper_id": "acl20_285",
+    "conference": "acl20",
+    "idd": 285,
+    "title": "MOOCCube: A Large-scale Data Repository for NLP Applications in MOOCs"
+  },
+  {
+    "paper_id": "fg15_22",
+    "conference": "fg15",
+    "idd": 22,
+    "title": "Three Dimensional Binary Edge Feature Representation for Pain Expression Analysis"
+  },
+  {
+    "paper_id": "acl20_303",
+    "conference": "acl20",
+    "idd": 303,
+    "title": "Representations of Syntax [MASK] Useful: Effects of Constituency and Dependency Structure in Recursive LSTMs"
+  },
+  {
+    "paper_id": "iclr20_169",
+    "conference": "iclr20",
+    "idd": 169,
+    "title": "HAMILTONIAN GENERATIVE NETWORKS"
+  },
+  {
+    "paper_id": "acl20_624",
+    "conference": "acl20",
+    "idd": 624,
+    "title": "From Zero to Hero: Human-In-The-Loop Entity Linking in Low Resource Domains"
+  },
+  {
+    "paper_id": "cvpr20_47",
+    "conference": "cvpr20",
+    "idd": 47,
+    "title": "Transformation GAN for Unsupervised Image Synthesis and Representation Learning"
+  },
+  {
+    "paper_id": "icml20_1061",
+    "conference": "icml20",
+    "idd": 1061,
+    "title": "Stochastic bandits with arm-dependent delays"
+  },
+  {
+    "paper_id": "icml19_415",
+    "conference": "icml19",
+    "idd": 415,
+    "title": "Transferability vs. Discriminability: Batch Spectral Penalization for Adversarial Domain Adaptation"
+  },
+  {
+    "paper_id": "icml19_432",
+    "conference": "icml19",
+    "idd": 432,
+    "title": "Overcoming Multi-model Forgetting"
+  },
+  {
+    "paper_id": "icml20_333",
+    "conference": "icml20",
+    "idd": 333,
+    "title": "Explainable and Discourse Topic-aware Neural Language Understanding"
+  },
+  {
+    "paper_id": "cvpr20_201",
+    "conference": "cvpr20",
+    "idd": 201,
+    "title": "DIST: Rendering Deep Implicit Signed Distance Function With Differentiable Sphere Tracing"
+  },
+  {
+    "paper_id": "icml20_672",
+    "conference": "icml20",
+    "idd": 672,
+    "title": "Optimal Continual Learning has Perfect Memory and is NP-HARD"
+  },
+  {
+    "paper_id": "cvpr20_1142",
+    "conference": "cvpr20",
+    "idd": 1142,
+    "title": "D2Det: Towards High Quality Object Detection and Instance Segmentation"
+  },
+  {
+    "paper_id": "cvpr20_113",
+    "conference": "cvpr20",
+    "idd": 113,
+    "title": "From Image Collections to Point Clouds With Self-Supervised Shape and Pose Networks"
+  },
+  {
+    "paper_id": "icml19_607",
+    "conference": "icml19",
+    "idd": 607,
+    "title": "State-Regularized Recurrent Neural Networks"
+  },
+  {
+    "paper_id": "icml20_586",
+    "conference": "icml20",
+    "idd": 586,
+    "title": "Fractional Underdamped Langevin Dynamics: Retargeting SGD with Momentum under Heavy-Tailed Gradient Noise"
+  },
+  {
+    "paper_id": "icml20_41",
+    "conference": "icml20",
+    "idd": 41,
+    "title": "New Oracle-Efficient Algorithms for Private Synthetic Data Release"
+  },
+  {
+    "paper_id": "acl20_750",
+    "conference": "acl20",
+    "idd": 750,
+    "title": "Multi-Domain Named Entity Recognition with Genre-Aware and Agnostic Inference"
+  },
+  {
+    "paper_id": "icml20_739",
+    "conference": "icml20",
+    "idd": 739,
+    "title": "Conditional gradient methods for  stochastically constrained convex minimization"
+  },
+  {
+    "paper_id": "acl18_365",
+    "conference": "acl18",
+    "idd": 365,
+    "title": "diaNED: Time-Aware Named Entity Disambiguation for Diachronic Corpora"
+  },
+  {
+    "paper_id": "icml19_249",
+    "conference": "icml19",
+    "idd": 249,
+    "title": "Rademacher Complexity for Adversarially Robust Generalization"
+  },
+  {
+    "paper_id": "eccv14_29",
+    "conference": "eccv14",
+    "idd": 29,
+    "title": "Microsoft COCO: Common Objects in Context"
+  },
+  {
+    "paper_id": "cvpr20_951",
+    "conference": "cvpr20",
+    "idd": 951,
+    "title": "Partial Weight Adaptation for Robust DNN Inference"
+  },
+  {
+    "paper_id": "icml19_618",
+    "conference": "icml19",
+    "idd": 618,
+    "title": "Accelerated Flow for Probability Distributions"
+  },
+  {
+    "paper_id": "cvpr20_254",
+    "conference": "cvpr20",
+    "idd": 254,
+    "title": "Blur Aware Calibration of Multi-Focus Plenoptic Camera"
+  },
+  {
+    "paper_id": "iclr20_615",
+    "conference": "iclr20",
+    "idd": 615,
+    "title": "PROXSGD: TRAINING STRUCTURED NEURAL NET-"
+  },
+  {
+    "paper_id": "cvpr20_327",
+    "conference": "cvpr20",
+    "idd": 327,
+    "title": "Spatial-Temporal Graph Convolutional Network for Video-based Person Re-identification"
+  },
+  {
+    "paper_id": "icml20_584",
+    "conference": "icml20",
+    "idd": 584,
+    "title": "Learning Task-Agnostic Embedding of Multiple Black-Box Experts for Multi-Task Model Fusion"
+  },
+  {
+    "paper_id": "cvpr20_840",
+    "conference": "cvpr20",
+    "idd": 840,
+    "title": "GAMIN: Generative Adversarial Multiple Imputation Network for Highly Missing Data"
+  },
+  {
+    "paper_id": "icml19_767",
+    "conference": "icml19",
+    "idd": 767,
+    "title": "Geometry and Symmetry in Short-and-Sparse Deconvolution"
+  },
+  {
+    "paper_id": "cvpr20_1339",
+    "conference": "cvpr20",
+    "idd": 1339,
+    "title": "Rethinking the Route Towards Weakly Supervised Object Localization"
+  },
+  {
+    "paper_id": "acl20_37",
+    "conference": "acl20",
+    "idd": 37,
+    "title": "Learning Source Phrase Representations for Neural Machine Translation"
+  },
+  {
+    "paper_id": "icml20_859",
+    "conference": "icml20",
+    "idd": 859,
+    "title": "Faster Graph Embeddings via Coarsening"
+  },
+  {
+    "paper_id": "cvpr20_152",
+    "conference": "cvpr20",
+    "idd": 152,
+    "title": "HRank: Filter Pruning using High-Rank Feature Map"
+  },
+  {
+    "paper_id": "cvpr20_1146",
+    "conference": "cvpr20",
+    "idd": 1146,
+    "title": "VectorNet: Encoding HD Maps and Agent Dynamics from Vectorized Representation"
+  },
+  {
+    "paper_id": "cvpr20_345",
+    "conference": "cvpr20",
+    "idd": 345,
+    "title": "Select, Supplement and Focus for RGB-D Saliency Detection"
+  },
+  {
+    "paper_id": "icml20_302",
+    "conference": "icml20",
+    "idd": 302,
+    "title": "Ordinal Non-negative Matrix Factorization for Recommendation"
+  },
+  {
+    "paper_id": "acl20_155",
+    "conference": "acl20",
+    "idd": 155,
+    "title": "MMPE: A Multi-Modal Interface for Post-Editing Machine Translation"
+  },
+  {
+    "paper_id": "cvpr20_678",
+    "conference": "cvpr20",
+    "idd": 678,
+    "title": "Robust Partial Matching for Person Search in the Wild"
+  },
+  {
+    "paper_id": "icml19_691",
+    "conference": "icml19",
+    "idd": 691,
+    "title": "Humor in Word Embeddings: Cockamamie Gobbledegook for Nincompoops"
+  },
+  {
+    "paper_id": "icml19_429",
+    "conference": "icml19",
+    "idd": 429,
+    "title": "Making Convolutional Networks Shift-Invariant Again"
+  },
+  {
+    "paper_id": "icml19_176",
+    "conference": "icml19",
+    "idd": 176,
+    "title": "Rate Distortion For Model Compression: From Theory To Practice"
+  }
+]
